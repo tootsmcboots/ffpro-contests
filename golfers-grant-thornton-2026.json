@@ -74,7 +74,7 @@
       "dk_name": "Chris Gotterup",
       "dk_id": "45265164",
       "dk_salary": 9600,
-      "projection": 111.6,
+      "projection": 114.9,
       "dk_partner_name": "Jennifer Kupcho",
       "dk_partner_id": "45265165",
       "projection_odds_only": 111.6,
@@ -87,14 +87,16 @@
       "projection_gotterup_rescaled": 108.29,
       "projection_gotterup_rank": 9,
       "projection_blend_weight": 0.5,
-      "projection_blend_reason": "50% Gotterup (rescaled to market mean/SD) / 50% market"
+      "projection_blend_reason": "50% Gotterup (rescaled to market mean/SD) / 50% market",
+      "projection_blended": 111.6,
+      "projection_manual_bump_pct": 3.0
     },
     {
       "name": "Alex Fitzpatrick / Lottie Woad",
       "dk_name": "Alex Fitzpatrick",
       "dk_id": "45265166",
       "dk_salary": 9300,
-      "projection": 109.5,
+      "projection": 112.8,
       "dk_partner_name": "Lottie Woad",
       "dk_partner_id": "45265167",
       "projection_odds_only": 109.7,
@@ -107,7 +109,9 @@
       "projection_gotterup_rescaled": 109.27,
       "projection_gotterup_rank": 8,
       "projection_blend_weight": 0.5,
-      "projection_blend_reason": "50% Gotterup (rescaled to market mean/SD) / 50% market"
+      "projection_blend_reason": "50% Gotterup (rescaled to market mean/SD) / 50% market",
+      "projection_blended": 109.5,
+      "projection_manual_bump_pct": 3.0
     },
     {
       "name": "Akshay Bhatia / Ruoning Yin",
@@ -254,7 +258,7 @@
       "dk_name": "Jackson Koivun",
       "dk_id": "45265182",
       "dk_salary": 6800,
-      "projection": 104.9,
+      "projection": 108.0,
       "dk_partner_name": "Kiara Romero",
       "dk_partner_id": "45265183",
       "projection_odds_only": 105.2,
@@ -267,7 +271,9 @@
       "projection_gotterup_rescaled": 104.3,
       "projection_gotterup_rank": 13,
       "projection_blend_weight": 0.35,
-      "projection_blend_reason": "35% Gotterup (rescaled to market mean/SD) / 65% market: Gotterup's skills for Jackson Koivun, Kiara Romero are imputed, so his weight is lowered"
+      "projection_blend_reason": "35% Gotterup (rescaled to market mean/SD) / 65% market: Gotterup's skills for Jackson Koivun, Kiara Romero are imputed, so his weight is lowered",
+      "projection_blended": 104.9,
+      "projection_manual_bump_pct": 3.0
     },
     {
       "name": "Ryan Gerard / Yealimi Noh",
