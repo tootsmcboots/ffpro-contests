@@ -1,0 +1,11 @@
+{
+  "contests": [
+    {
+      "id": "grant-thornton-dk",
+      "name": "Grant Thornton · DK Main",
+      "detail": "Duos · DraftKings only",
+      "sites": ["draftkings"],
+      "url": "golfers-grant-thornton-2026.json"
+    }
+  ]
+}
