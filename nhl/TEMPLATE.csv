@@ -1,0 +1,3 @@
+sport,site,slate_id,slate_name,player_name,player_id,team,opponent,position,salary,projection,ownership,ceiling,floor,game_time,status
+nhl,DK,nhl-2026-12-12-dk-main,EXAMPLE DATA - NHL Main,EXAMPLE Center (not real),41000001,EDM,CGY,C,7800,14.2,18.0,24.0,6.5,2026-12-12T19:00:00-05:00,
+nhl,DK,nhl-2026-12-12-dk-main,EXAMPLE DATA - NHL Main,EXAMPLE Goalie (not real),41000002,CGY,@EDM,G,8200,11.6,8.5,19.0,4.0,2026-12-12T19:00:00-05:00,
