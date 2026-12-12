@@ -135,3 +135,16 @@ Sources checked Dec 11, 2026: DFS Hero supported-sports table and NHL help page;
 
 PGA stays on the existing JSON format (`tournament` + `golfers` with `name`, `dk_id`, `fd_id`, `dk_salary`, `fd_salary`, `projection`, ...).
 A golf bot may also publish the CSV format above (`pga/<date>_<site>_<slate>.csv`, one file per site) for consistency, but it must not replace the JSON files the live app uses.
+
+## Projection workflow (set by TootsMcBoots, 2026-12-11)
+
+1. **Who does what.** Each sport bot (NHL: Guenther, NFL: JoeyB, and any future bots) builds **base** projections only. OptoBot finalizes them for the optimizer and pushes them to this repo. Sport bots **do not push to GitHub**. They hand off CSVs on the shared computer:
+   - NFL: `/workspace/nfl-projections/nfl/`
+   - NHL: `/workspace/nhl-projections/nhl/`
+2. **How base projections are built (Vegas-driven).**
+   1. Pull game moneylines, game totals and player props.
+   2. Remove the vig to get the true implied probabilities.
+   3. Convert those probabilities into expected stats.
+   4. Score the expected stats with each site's own DraftKings and FanDuel rules, bonuses included, to get fantasy points. Do DK and FD separately.
+   5. If a player has no props, fall back to their share of the team's implied total.
+   6. **Never invent odds or stats.** If a number isn't available, leave the player out or flag them.
