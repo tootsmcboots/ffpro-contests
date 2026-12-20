@@ -1,273 +1,273 @@
 sport,site,slate_id,slate_name,player_name,player_id,team,opponent,position,salary,projection,ownership,ceiling,floor,game_time,status,basis
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Joe Burrow,138000-63336,CIN,CAR,QB,8500,25.72,,,,2026-12-20T13:00:00-05:00,,sheet:QB+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jordan Love,138000-69017,GB,MIA,QB,8000,21.24,,,,2026-12-20T13:00:00-05:00,,sheet:QB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Cam Ward,138000-168356,TEN,IND,QB,7000,19.50,,,,2026-12-20T13:00:00-05:00,,sheet:QB+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Joe Burrow,138000-63336,CIN,CAR,QB,8500,25.89,,,,2026-12-20T13:00:00-05:00,,sheet:QB+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jordan Love,138000-69017,GB,MIA,QB,8000,21.43,,,,2026-12-20T13:00:00-05:00,,sheet:QB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Cam Ward,138000-168356,TEN,IND,QB,7000,19.08,,,,2026-12-20T13:00:00-05:00,,sheet:QB+pace3
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Bucky Irving,138000-152664,TB,NO,RB,7700,0,,,,2026-12-20T13:00:00-05:00,O,sheet:RB:OUT
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Chuba Hubbard,138000-87467,CAR,CIN,RB,8600,19.88,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Matthew Stafford,138000-6654,LAR,DAL,QB,7200,17.51,,,,2026-12-20T16:25:00-05:00,,sheet:QB+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Bryce Young,138000-119606,CAR,CIN,QB,7400,19.35,,,,2026-12-20T13:00:00-05:00,,sheet:QB+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,C.J. Stroud,138000-129471,HOU,JAX,QB,7600,18.26,,,,2026-12-20T13:00:00-05:00,,sheet:QB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jayden Daniels,138000-102785,WAS,ATL,QB,7900,18.27,,,,2026-12-20T13:00:00-05:00,,sheet:QB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Geno Smith,138000-26483,NYJ,ARI,QB,6800,16.82,,,,2026-12-20T16:05:00-05:00,,sheet:QB+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Anthony Richardson Sr.,138000-129315,IND,TEN,QB,7500,20.73,,,,2026-12-20T13:00:00-05:00,,sheet:QB+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Blake Corum,138000-137967,LAR,DAL,RB,7800,20.41,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ja'Marr Chase,138000-85701,CIN,CAR,WR,9200,20.12,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Dak Prescott,138000-31716,DAL,LAR,QB,8200,19.71,,,,2026-12-20T16:25:00-05:00,,sheet:QB+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Bo Nix,138000-102965,DEN,LV,QB,7100,18.37,,,,2026-12-20T16:25:00-05:00,,sheet:QB+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jonathan Taylor,138000-89675,IND,TEN,RB,8300,18.28,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tony Pollard,138000-63759,TEN,IND,RB,7600,18.45,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Baker Mayfield,138000-41535,TB,NO,QB,7300,18.15,,,,2026-12-20T13:00:00-05:00,,sheet:QB+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Bijan Robinson,138000-136855,ATL,WAS,RB,8500,18.79,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Fernando Mendoza,138000-175137,LV,DEN,QB,6500,15.12,,,,2026-12-20T16:25:00-05:00,,sheet:QB+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,J.J. McCarthy,138000-152575,NYG,CLE,QB,6700,15.13,,,,2026-12-20T13:00:00-05:00,,sheet:QB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Shedeur Sanders,138000-184183,CLE,NYG,QB,6900,16.91,,,,2026-12-20T13:00:00-05:00,,sheet:QB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Mason Rudolph,138000-53729,PIT,BAL,QB,6600,14.03,,,,2026-12-20T13:00:00-05:00,,sheet:QB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kedon Slovis,138000-102933,ARI,NYJ,QB,6700,13.62,,,,2026-12-20T16:05:00-05:00,,sheet:QB+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Carnell Tate,138000-183756,TEN,IND,WR,7200,14.92,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Chase Brown,138000-89493,CIN,CAR,RB,7100,16.83,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Chuba Hubbard,138000-87467,CAR,CIN,RB,8600,19.64,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Matthew Stafford,138000-6654,LAR,DAL,QB,7200,17.62,,,,2026-12-20T16:25:00-05:00,,sheet:QB+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Bryce Young,138000-119606,CAR,CIN,QB,7400,19.40,,,,2026-12-20T13:00:00-05:00,,sheet:QB+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,C.J. Stroud,138000-129471,HOU,JAX,QB,7600,18.29,,,,2026-12-20T13:00:00-05:00,,sheet:QB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jayden Daniels,138000-102785,WAS,ATL,QB,7900,18.59,,,,2026-12-20T13:00:00-05:00,,sheet:QB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Geno Smith,138000-26483,NYJ,ARI,QB,6800,16.97,,,,2026-12-20T16:05:00-05:00,,sheet:QB+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Anthony Richardson Sr.,138000-129315,IND,TEN,QB,7500,20.15,,,,2026-12-20T13:00:00-05:00,,sheet:QB+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Blake Corum,138000-137967,LAR,DAL,RB,7800,20.16,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ja'Marr Chase,138000-85701,CIN,CAR,WR,9200,20.31,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Dak Prescott,138000-31716,DAL,LAR,QB,8200,19.96,,,,2026-12-20T16:25:00-05:00,,sheet:QB+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Bo Nix,138000-102965,DEN,LV,QB,7100,18.24,,,,2026-12-20T16:25:00-05:00,,sheet:QB+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jonathan Taylor,138000-89675,IND,TEN,RB,8300,17.30,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tony Pollard,138000-63759,TEN,IND,RB,7600,18.10,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Baker Mayfield,138000-41535,TB,NO,QB,7300,18.34,,,,2026-12-20T13:00:00-05:00,,sheet:QB+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Bijan Robinson,138000-136855,ATL,WAS,RB,8500,17.75,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Fernando Mendoza,138000-175137,LV,DEN,QB,6500,15.05,,,,2026-12-20T16:25:00-05:00,,sheet:QB+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,J.J. McCarthy,138000-152575,NYG,CLE,QB,6700,15.06,,,,2026-12-20T13:00:00-05:00,,sheet:QB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Shedeur Sanders,138000-184183,CLE,NYG,QB,6900,16.92,,,,2026-12-20T13:00:00-05:00,,sheet:QB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Mason Rudolph,138000-53729,PIT,BAL,QB,6600,13.96,,,,2026-12-20T13:00:00-05:00,,sheet:QB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kedon Slovis,138000-102933,ARI,NYJ,QB,6700,13.74,,,,2026-12-20T16:05:00-05:00,,sheet:QB+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Carnell Tate,138000-183756,TEN,IND,WR,7200,14.80,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Chase Brown,138000-89493,CIN,CAR,RB,7100,16.09,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Trevor Lawrence,138000-89951,JAX,HOU,QB,7700,0.00,,,,2026-12-20T13:00:00-05:00,,sheet:QB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Christian Watson,138000-169776,GB,MIA,WR,7700,15.54,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jonah Coleman,138000-167622,DEN,LV,RB,7300,14.77,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Spencer Rattler,138000-111557,NO,TB,QB,6900,15.13,,,,2026-12-20T13:00:00-05:00,,sheet:QB+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,CeeDee Lamb,138000-86631,DAL,LAR,WR,8700,18.59,,,,2026-12-20T16:25:00-05:00,Q,sheet:WR+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Matthew Golden,138000-166916,GB,MIA,WR,7900,16.45,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kyren Williams,138000-104433,LAR,DAL,RB,6500,10.38,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Andy Dalton,138000-14225,ATL,WAS,QB,6700,12.55,,,,2026-12-20T13:00:00-05:00,,sheet:QB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jacoby Brissett,138000-30231,BAL,PIT,QB,6800,14.76,,,,2026-12-20T13:00:00-05:00,,sheet:QB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Javonte Williams,138000-93541,DAL,LAR,RB,8100,14.55,,,,2026-12-20T16:25:00-05:00,Q,sheet:RB+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tee Higgins,138000-89981,CIN,CAR,WR,7100,14.56,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Bhayshul Tuten,138000-160620,JAX,HOU,RB,6700,12.14,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tetairoa McMillan,138000-167620,CAR,CIN,WR,7400,13.20,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jaylen Warren,138000-112057,PIT,BAL,RB,7200,13.15,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Breece Hall,138000-103064,NYJ,ARI,RB,6600,11.97,,,,2026-12-20T16:05:00-05:00,,sheet:RB+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Drake London,138000-112745,ATL,WAS,WR,7300,14.75,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Derrick Henry,138000-39280,BAL,PIT,RB,8200,12.59,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kyle McCord,138000-152646,MIA,GB,QB,6600,10.83,,,,2026-12-20T13:00:00-05:00,,sheet:QB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ashton Jeanty,138000-167031,LV,DEN,RB,6400,12.34,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Josh Jacobs,138000-72731,GB,MIA,RB,7000,15.56,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jakobi Meyers,138000-63634,JAX,HOU,WR,6300,6.12,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Braelon Allen,138000-158412,NYJ,ARI,RB,6200,10.85,,,,2026-12-20T16:05:00-05:00,,sheet:RB+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jacory Croskey-Merritt,138000-117178,WAS,ATL,RB,6800,11.76,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Christian Watson,138000-169776,GB,MIA,WR,7700,15.71,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jonah Coleman,138000-167622,DEN,LV,RB,7300,14.46,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Spencer Rattler,138000-111557,NO,TB,QB,6900,15.14,,,,2026-12-20T13:00:00-05:00,,sheet:QB+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,CeeDee Lamb,138000-86631,DAL,LAR,WR,8700,18.27,,,,2026-12-20T16:25:00-05:00,Q,sheet:WR+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Matthew Golden,138000-166916,GB,MIA,WR,7900,16.63,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kyren Williams,138000-104433,LAR,DAL,RB,6500,10.62,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Andy Dalton,138000-14225,ATL,WAS,QB,6700,12.46,,,,2026-12-20T13:00:00-05:00,,sheet:QB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jacoby Brissett,138000-30231,BAL,PIT,QB,6800,14.74,,,,2026-12-20T13:00:00-05:00,,sheet:QB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Javonte Williams,138000-93541,DAL,LAR,RB,8100,14.19,,,,2026-12-20T16:25:00-05:00,Q,sheet:RB+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tee Higgins,138000-89981,CIN,CAR,WR,7100,14.59,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Bhayshul Tuten,138000-160620,JAX,HOU,RB,6700,11.98,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tetairoa McMillan,138000-167620,CAR,CIN,WR,7400,13.09,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jaylen Warren,138000-112057,PIT,BAL,RB,7200,12.83,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Breece Hall,138000-103064,NYJ,ARI,RB,6600,11.83,,,,2026-12-20T16:05:00-05:00,,sheet:RB+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Drake London,138000-112745,ATL,WAS,WR,7300,14.58,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Derrick Henry,138000-39280,BAL,PIT,RB,8200,12.51,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kyle McCord,138000-152646,MIA,GB,QB,6600,0.00,,,,2026-12-20T13:00:00-05:00,,sheet:QB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ashton Jeanty,138000-167031,LV,DEN,RB,6400,12.35,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Josh Jacobs,138000-72731,GB,MIA,RB,7000,15.97,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jakobi Meyers,138000-63634,JAX,HOU,WR,6300,6.04,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Braelon Allen,138000-158412,NYJ,ARI,RB,6200,10.58,,,,2026-12-20T16:05:00-05:00,,sheet:RB+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jacory Croskey-Merritt,138000-117178,WAS,ATL,RB,6800,11.96,,,,2026-12-20T13:00:00-05:00,,sheet:RB
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Trey McBride,138000-91750,ARI,NYJ,TE,6500,13.30,,,,2026-12-20T16:05:00-05:00,,sheet:TE+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,George Pickens,138000-110246,DAL,LAR,WR,7000,13.21,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Chris Olave,138000-87770,NO,TB,WR,8100,13.20,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Zay Flowers,138000-112295,BAL,PIT,WR,7800,14.47,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Malik Nabers,138000-151761,NYG,CLE,WR,6900,11.64,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jalen Coker,138000-201547,CAR,CIN,WR,6100,11.86,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Garrett Wilson,138000-103564,NYJ,ARI,WR,6700,11.49,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tyler Allgeier,138000-90428,ARI,NYJ,RB,6000,8.73,,,,2026-12-20T16:05:00-05:00,,sheet:RB+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,George Pickens,138000-110246,DAL,LAR,WR,7000,13.07,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Chris Olave,138000-87770,NO,TB,WR,8100,13.05,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Zay Flowers,138000-112295,BAL,PIT,WR,7800,14.36,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Malik Nabers,138000-151761,NYG,CLE,WR,6900,11.79,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jalen Coker,138000-201547,CAR,CIN,WR,6100,11.64,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Garrett Wilson,138000-103564,NYJ,ARI,WR,6700,11.44,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tyler Allgeier,138000-90428,ARI,NYJ,RB,6000,10.52,,,,2026-12-20T16:05:00-05:00,,sheet:RB+pace1
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Quinshon Judkins,138000-169410,CLE,NYG,RB,6100,0,,,,2026-12-20T13:00:00-05:00,O,sheet:RB:OUT
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Cam Skattebo,138000-183240,NYG,CLE,RB,6300,9.42,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Green Bay Packers,138000-12533,GB,MIA,DST,5000,8.12,,,,2026-12-20T13:00:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,RJ Harvey,138000-110484,DEN,LV,RB,5800,8.36,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tyler Warren,138000-137530,IND,TEN,TE,5300,8.59,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Cam Skattebo,138000-183240,NYG,CLE,RB,6300,9.50,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Green Bay Packers,138000-12533,GB,MIA,DST,5000,7.82,,,,2026-12-20T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,RJ Harvey,138000-110484,DEN,LV,RB,5800,8.21,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tyler Warren,138000-137530,IND,TEN,TE,5300,8.36,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace3
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Konata Mumpfield,138000-154000,LAR,DAL,WR,5900,9.86,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tampa Bay Buccaneers,138000-12551,TB,NO,DST,4400,7.27,,,,2026-12-20T13:00:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Isaiah Likely,138000-87260,NYG,CLE,TE,6200,9.82,,,,2026-12-20T13:00:00-05:00,,sheet:TE
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tyler Higbee,138000-47870,LAR,DAL,TE,4900,7.79,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Travis Etienne Jr.,138000-89956,NO,TB,RB,6000,9.59,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tampa Bay Buccaneers,138000-12551,TB,NO,DST,4400,7.28,,,,2026-12-20T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Isaiah Likely,138000-87260,NYG,CLE,TE,6200,9.95,,,,2026-12-20T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tyler Higbee,138000-47870,LAR,DAL,TE,4900,7.85,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Travis Etienne Jr.,138000-89956,NO,TB,RB,6000,9.51,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ollie Gordon II,138000-166112,MIA,GB,RB,5400,0,,,,2026-12-20T13:00:00-05:00,O,sheet:RB:OUT
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Pittsburgh Steelers,138000-12547,PIT,BAL,DST,4800,6.81,,,,2026-12-20T13:00:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Stefon Diggs,138000-25079,WAS,ATL,WR,6200,9.64,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Harrison Wallace III,138000-152593,ARI,NYJ,WR,5800,8.09,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,KC Concepcion Jr.,138000-183649,CLE,NYG,WR,6000,10.96,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Harold Fannin Jr.,138000-172699,CLE,NYG,TE,5700,9.53,,,,2026-12-20T13:00:00-05:00,,sheet:TE
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Pat Bryant,138000-155551,DEN,LV,WR,6500,8.80,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Woody Marks,138000-138774,HOU,JAX,RB,5900,9.06,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Brock Bowers,138000-151794,LV,DEN,TE,6800,12.37,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Nico Collins,138000-91419,HOU,JAX,WR,7600,12.50,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Washington Commanders,138000-12552,WAS,ATL,DST,3800,6.92,,,,2026-12-20T13:00:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,New York Giants,138000-12543,NYG,CLE,DST,3900,6.96,,,,2026-12-20T13:00:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Denver Broncos,138000-12531,DEN,LV,DST,4900,6.73,,,,2026-12-20T16:25:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Pittsburgh Steelers,138000-12547,PIT,BAL,DST,4800,6.92,,,,2026-12-20T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Stefon Diggs,138000-25079,WAS,ATL,WR,6200,9.75,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Harrison Wallace III,138000-152593,ARI,NYJ,WR,5800,8.20,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,KC Concepcion Jr.,138000-183649,CLE,NYG,WR,6000,10.92,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Harold Fannin Jr.,138000-172699,CLE,NYG,TE,5700,9.51,,,,2026-12-20T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Pat Bryant,138000-155551,DEN,LV,WR,6500,8.67,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Woody Marks,138000-138774,HOU,JAX,RB,5900,9.03,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Brock Bowers,138000-151794,LV,DEN,TE,6800,12.23,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Nico Collins,138000-91419,HOU,JAX,WR,7600,12.66,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Washington Commanders,138000-12552,WAS,ATL,DST,3800,6.72,,,,2026-12-20T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,New York Giants,138000-12543,NYG,CLE,DST,3900,6.78,,,,2026-12-20T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Denver Broncos,138000-12531,DEN,LV,DST,4900,6.58,,,,2026-12-20T16:25:00-05:00,,sheet:DST
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Emeka Egbuka,138000-152655,TB,NO,WR,5800,9.79,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Cleveland Browns,138000-12529,CLE,NYG,DST,4500,6.53,,,,2026-12-20T13:00:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jaylen Waddle,138000-90573,DEN,LV,WR,5800,9.31,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Samaje Perine,138000-52451,CIN,CAR,RB,5400,4.91,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Colby Parkinson,138000-89588,LAR,DAL,TE,5000,6.17,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ted Hurst III,138000-206341,TB,NO,WR,5600,8.07,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Caleb Douglas,138000-172647,MIA,GB,WR,5900,8.09,,,,2026-12-20T13:00:00-05:00,Q,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,New York Jets,138000-12544,NYJ,ARI,DST,4700,7.08,,,,2026-12-20T16:05:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Elic Ayomanor,138000-172861,TEN,IND,WR,5300,6.10,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Omar Cooper Jr.,138000-172715,NYJ,ARI,WR,5700,6.82,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Justice Hill,138000-71521,BAL,PIT,RB,5600,6.03,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jawhar Jordan,138000-103308,HOU,JAX,RB,5500,5.56,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Antonio Williams,138000-166323,WAS,ATL,WR,5500,6.86,,,,2026-12-20T13:00:00-05:00,Q,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Cade Otton,138000-86811,TB,NO,TE,5200,6.53,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Adonai Mitchell,138000-151789,NYJ,ARI,WR,5600,7.52,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Chig Okonkwo,138000-88297,WAS,ATL,TE,4800,7.80,,,,2026-12-20T13:00:00-05:00,,sheet:TE
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Gunnar Helm,138000-152148,TEN,IND,TE,5000,6.15,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tre Tucker,138000-103619,LV,DEN,WR,5200,5.69,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Houston Texans,138000-12556,HOU,JAX,DST,4200,6.83,,,,2026-12-20T13:00:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Cincinnati Bengals,138000-12528,CIN,CAR,DST,4100,5.04,,,,2026-12-20T13:00:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tommy Tremble,138000-91101,CAR,CIN,TE,5000,9.75,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Chris Godwin Jr.,138000-55635,TB,NO,WR,5200,5.42,,,,2026-12-20T13:00:00-05:00,Q,sheet:WR+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,DK Metcalf,138000-73048,PIT,BAL,WR,6600,9.08,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Denzel Boston,138000-167110,CLE,NYG,WR,5400,6.31,,,,2026-12-20T13:00:00-05:00,Q,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Baltimore Ravens,138000-12555,BAL,PIT,DST,4600,6.12,,,,2026-12-20T13:00:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Laquon Treadwell,138000-41806,IND,TEN,WR,5200,6.25,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Cleveland Browns,138000-12529,CLE,NYG,DST,4500,6.51,,,,2026-12-20T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jaylen Waddle,138000-90573,DEN,LV,WR,5800,9.16,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Samaje Perine,138000-52451,CIN,CAR,RB,5400,4.93,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Colby Parkinson,138000-89588,LAR,DAL,TE,5000,6.22,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ted Hurst III,138000-206341,TB,NO,WR,5600,8.16,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Caleb Douglas,138000-172647,MIA,GB,WR,5900,8.27,,,,2026-12-20T13:00:00-05:00,Q,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,New York Jets,138000-12544,NYJ,ARI,DST,4700,7.05,,,,2026-12-20T16:05:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Elic Ayomanor,138000-172861,TEN,IND,WR,5300,6.02,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Omar Cooper Jr.,138000-172715,NYJ,ARI,WR,5700,6.79,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Justice Hill,138000-71521,BAL,PIT,RB,5600,6.06,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jawhar Jordan,138000-103308,HOU,JAX,RB,5500,5.54,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Antonio Williams,138000-166323,WAS,ATL,WR,5500,7.03,,,,2026-12-20T13:00:00-05:00,Q,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Cade Otton,138000-86811,TB,NO,TE,5200,6.51,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Adonai Mitchell,138000-151789,NYJ,ARI,WR,5600,7.49,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Chig Okonkwo,138000-88297,WAS,ATL,TE,4800,7.60,,,,2026-12-20T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Gunnar Helm,138000-152148,TEN,IND,TE,5000,6.05,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tre Tucker,138000-103619,LV,DEN,WR,5200,5.65,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Houston Texans,138000-12556,HOU,JAX,DST,4200,6.75,,,,2026-12-20T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Cincinnati Bengals,138000-12528,CIN,CAR,DST,4100,5.02,,,,2026-12-20T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tommy Tremble,138000-91101,CAR,CIN,TE,5000,9.59,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Chris Godwin Jr.,138000-55635,TB,NO,WR,5200,5.45,,,,2026-12-20T13:00:00-05:00,Q,sheet:WR+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,DK Metcalf,138000-73048,PIT,BAL,WR,6600,8.91,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Denzel Boston,138000-167110,CLE,NYG,WR,5400,6.15,,,,2026-12-20T13:00:00-05:00,Q,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Baltimore Ravens,138000-12555,BAL,PIT,DST,4600,6.28,,,,2026-12-20T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Laquon Treadwell,138000-41806,IND,TEN,WR,5200,6.00,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace3
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Dylan Sampson,138000-174486,CLE,NYG,RB,5700,7.76,,,,2026-12-20T13:00:00-05:00,,sheet:RB
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Darren Waller,138000-25011,CAR,CIN,TE,5000,0.00,,,,2026-12-20T13:00:00-05:00,D,sheet:TE
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Malachi Fields,138000-156740,NYG,CLE,WR,5400,5.67,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Josh Cameron,138000-158529,JAX,HOU,WR,5500,2.75,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Savion Williams,138000-120642,GB,MIA,WR,5300,5.76,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Malachi Fields,138000-156740,NYG,CLE,WR,5400,5.50,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Josh Cameron,138000-158529,JAX,HOU,WR,5500,2.71,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Savion Williams,138000-120642,GB,MIA,WR,5300,5.98,,,,2026-12-20T13:00:00-05:00,,sheet:WR
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tutu Atwell,138000-92976,LAR,DAL,WR,5600,3.45,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Rico Dowdle,138000-72297,PIT,BAL,RB,5700,6.14,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Austin Ekeler,138000-80001,WAS,ATL,RB,5000,4.84,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,New Orleans Saints,138000-12542,NO,TB,DST,3100,5.40,,,,2026-12-20T13:00:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Courtland Sutton,138000-57403,DEN,LV,WR,5600,5.03,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Mike Gesicki,138000-56265,CIN,CAR,TE,5200,4.87,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Xavier Hutchinson,138000-119788,HOU,JAX,WR,5700,5.94,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Pat Freiermuth,138000-86244,PIT,BAL,TE,5000,5.77,,,,2026-12-20T13:00:00-05:00,,sheet:TE
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Devaughn Vele,138000-103511,NO,TB,WR,5700,5.82,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kyle Pitts Sr.,138000-86080,ATL,WAS,TE,5100,6.82,,,,2026-12-20T13:00:00-05:00,,sheet:TE
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Michael Mayer,138000-138998,LV,DEN,TE,4900,4.95,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,MarShawn Lloyd,138000-119697,GB,MIA,RB,5000,3.82,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jacksonville Jaguars,138000-12554,JAX,HOU,DST,4300,5.15,,,,2026-12-20T13:00:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Las Vegas Raiders,138000-12537,LV,DEN,DST,3500,4.69,,,,2026-12-20T16:25:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Andrei Iosivas,138000-185593,CIN,CAR,WR,5000,2.34,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Xavier Restrepo,138000-129560,TEN,IND,WR,5100,5.58,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tennessee Titans,138000-12534,TEN,IND,DST,3200,4.75,,,,2026-12-20T13:00:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Los Angeles Rams,138000-12538,LAR,DAL,DST,4000,4.87,,,,2026-12-20T16:25:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Reggie Virgil,138000-171332,ARI,NYJ,WR,5100,3.79,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Bam Knight,138000-103252,ARI,NYJ,RB,4800,4.74,,,,2026-12-20T16:05:00-05:00,Q,sheet:RB+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ryan Flournoy,138000-201233,DAL,LAR,WR,5400,6.16,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Rachaad White,138000-137902,WAS,ATL,RB,4900,2.51,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Seth McGowan,138000-120085,IND,TEN,RB,5000,3.60,,,,2026-12-20T13:00:00-05:00,Q,sheet:RB+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Pierre Strong Jr.,138000-160306,GB,MIA,RB,4500,4.62,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Rico Dowdle,138000-72297,PIT,BAL,RB,5700,5.96,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Austin Ekeler,138000-80001,WAS,ATL,RB,5000,4.89,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,New Orleans Saints,138000-12542,NO,TB,DST,3100,5.18,,,,2026-12-20T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Courtland Sutton,138000-57403,DEN,LV,WR,5600,4.98,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Mike Gesicki,138000-56265,CIN,CAR,TE,5200,4.65,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Xavier Hutchinson,138000-119788,HOU,JAX,WR,5700,5.92,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Pat Freiermuth,138000-86244,PIT,BAL,TE,5000,6.11,,,,2026-12-20T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Devaughn Vele,138000-103511,NO,TB,WR,5700,5.76,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kyle Pitts Sr.,138000-86080,ATL,WAS,TE,5100,6.88,,,,2026-12-20T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Michael Mayer,138000-138998,LV,DEN,TE,4900,4.75,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,MarShawn Lloyd,138000-119697,GB,MIA,RB,5000,3.77,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jacksonville Jaguars,138000-12554,JAX,HOU,DST,4300,5.13,,,,2026-12-20T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Las Vegas Raiders,138000-12537,LV,DEN,DST,3500,4.65,,,,2026-12-20T16:25:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Andrei Iosivas,138000-185593,CIN,CAR,WR,5000,2.35,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Xavier Restrepo,138000-129560,TEN,IND,WR,5100,5.56,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tennessee Titans,138000-12534,TEN,IND,DST,3200,5.10,,,,2026-12-20T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Los Angeles Rams,138000-12538,LAR,DAL,DST,4000,4.80,,,,2026-12-20T16:25:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Reggie Virgil,138000-171332,ARI,NYJ,WR,5100,3.90,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Bam Knight,138000-103252,ARI,NYJ,RB,4800,4.78,,,,2026-12-20T16:05:00-05:00,Q,sheet:RB+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ryan Flournoy,138000-201233,DAL,LAR,WR,5400,5.94,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Rachaad White,138000-137902,WAS,ATL,RB,4900,2.63,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Seth McGowan,138000-120085,IND,TEN,RB,5000,3.69,,,,2026-12-20T13:00:00-05:00,Q,sheet:RB+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Pierre Strong Jr.,138000-160306,GB,MIA,RB,4500,4.67,,,,2026-12-20T13:00:00-05:00,,sheet:RB
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,CJ Daniels,138000-136172,LAR,DAL,WR,4000,2.70,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Brenton Strange,138000-103587,JAX,HOU,TE,5100,4.62,,,,2026-12-20T13:00:00-05:00,,sheet:TE
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Germie Bernard,138000-167636,PIT,BAL,WR,5700,4.37,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kaleb Johnson,138000-168916,GB,MIA,RB,5600,3.62,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jerry Jeudy,138000-90561,CLE,NYG,WR,5300,3.57,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Marvin Harrison Jr.,138000-152651,HOU,JAX,WR,5300,5.39,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Mike Washington Jr.,138000-154008,LV,DEN,RB,5100,4.04,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jonathon Brooks,138000-158968,CAR,CIN,RB,5300,3.63,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Greg Dulcich,138000-91931,MIA,GB,TE,4600,4.35,,,,2026-12-20T13:00:00-05:00,,sheet:TE
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tank Dell,138000-129291,HOU,JAX,WR,5400,5.82,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jordyn Tyson,138000-172675,NO,TB,WR,5500,6.58,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Carolina Panthers,138000-12553,CAR,CIN,DST,3000,4.06,,,,2026-12-20T13:00:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Arizona Cardinals,138000-12546,ARI,NYJ,DST,3400,4.96,,,,2026-12-20T16:05:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Dallas Cowboys,138000-12530,DAL,LAR,DST,3700,3.68,,,,2026-12-20T16:25:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Indianapolis Colts,138000-12535,IND,TEN,DST,3600,5.28,,,,2026-12-20T13:00:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Mason Taylor,138000-168054,NYJ,ARI,TE,4900,4.86,,,,2026-12-20T16:05:00-05:00,,sheet:TE+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Treylon Burks,138000-110259,WAS,ATL,WR,5100,5.15,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Atlanta Falcons,138000-12525,ATL,WAS,DST,3300,4.86,,,,2026-12-20T13:00:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Chris Bell,138000-170825,MIA,GB,WR,5000,4.74,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Audric Estime,138000-157150,NO,TB,RB,5200,4.20,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Anthony Gould,138000-102882,IND,TEN,WR,5400,5.73,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Chris Brooks,138000-91488,GB,MIA,RB,5500,3.68,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tez Johnson,138000-128624,TB,NO,WR,4900,3.60,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Mitchell Evans,138000-154124,CAR,CIN,TE,4400,4.23,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Michael Carter,138000-93539,TEN,IND,RB,4200,3.76,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Miami Dolphins,138000-12539,MIA,GB,DST,3000,3.92,,,,2026-12-20T13:00:00-05:00,,sheet:DST
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Evan Engram,138000-41872,DEN,LV,TE,4600,4.63,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Juwan Johnson,138000-64808,NO,TB,TE,4800,5.03,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Dalton Schultz,138000-55042,HOU,JAX,TE,5000,5.06,,,,2026-12-20T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Brenton Strange,138000-103587,JAX,HOU,TE,5100,4.63,,,,2026-12-20T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Germie Bernard,138000-167636,PIT,BAL,WR,5700,4.17,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kaleb Johnson,138000-168916,GB,MIA,RB,5600,3.69,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jerry Jeudy,138000-90561,CLE,NYG,WR,5300,3.58,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Marvin Harrison Jr.,138000-152651,HOU,JAX,WR,5300,5.34,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Mike Washington Jr.,138000-154008,LV,DEN,RB,5100,3.83,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jonathon Brooks,138000-158968,CAR,CIN,RB,5300,3.52,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Greg Dulcich,138000-91931,MIA,GB,TE,4600,4.50,,,,2026-12-20T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tank Dell,138000-129291,HOU,JAX,WR,5400,5.83,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jordyn Tyson,138000-172675,NO,TB,WR,5500,6.83,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Carolina Panthers,138000-12553,CAR,CIN,DST,3000,3.91,,,,2026-12-20T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Arizona Cardinals,138000-12546,ARI,NYJ,DST,3400,4.93,,,,2026-12-20T16:05:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Dallas Cowboys,138000-12530,DAL,LAR,DST,3700,3.66,,,,2026-12-20T16:25:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Indianapolis Colts,138000-12535,IND,TEN,DST,3600,5.52,,,,2026-12-20T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Mason Taylor,138000-168054,NYJ,ARI,TE,4900,4.84,,,,2026-12-20T16:05:00-05:00,,sheet:TE+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Treylon Burks,138000-110259,WAS,ATL,WR,5100,5.10,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Atlanta Falcons,138000-12525,ATL,WAS,DST,3300,4.60,,,,2026-12-20T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Chris Bell,138000-170825,MIA,GB,WR,5000,5.16,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Audric Estime,138000-157150,NO,TB,RB,5200,3.99,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Anthony Gould,138000-102882,IND,TEN,WR,5400,5.60,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Chris Brooks,138000-91488,GB,MIA,RB,5500,3.17,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tez Johnson,138000-128624,TB,NO,WR,4900,3.63,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Mitchell Evans,138000-154124,CAR,CIN,TE,4400,4.15,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Michael Carter,138000-93539,TEN,IND,RB,4200,3.72,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Miami Dolphins,138000-12539,MIA,GB,DST,3000,3.77,,,,2026-12-20T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Evan Engram,138000-41872,DEN,LV,TE,4600,4.58,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Juwan Johnson,138000-64808,NO,TB,TE,4800,5.02,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Dalton Schultz,138000-55042,HOU,JAX,TE,5000,4.79,,,,2026-12-20T13:00:00-05:00,,sheet:TE
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Will Mallory,138000-94116,IND,TEN,TE,4000,0,,,,2026-12-20T13:00:00-05:00,O,sheet:TE:OUT
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Calvin Ridley,138000-64555,TEN,IND,WR,4500,2.46,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Raheim Sanders,138000-151806,CLE,NYG,RB,5900,10.34,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ja'Kobi Lane,138000-190930,BAL,PIT,WR,5100,3.54,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kayshon Boutte,138000-119653,HOU,JAX,WR,5100,2.87,,,,2026-12-20T13:00:00-05:00,Q,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Xavier Smith,138000-113096,LAR,DAL,WR,4800,3.68,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jahan Dotson,138000-86229,ATL,WAS,WR,4900,4.04,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Rashod Bateman,138000-85845,BAL,PIT,WR,5300,4.03,,,,2026-12-20T13:00:00-05:00,Q,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Alvin Kamara,138000-42104,NO,TB,RB,4900,2.91,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Van Jefferson,138000-64581,WAS,ATL,WR,4300,3.62,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ashton Dulin,138000-104012,IND,TEN,WR,5300,2.85,,,,2026-12-20T13:00:00-05:00,Q,sheet:WR+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jack Bech,138000-151741,LV,DEN,WR,5200,3.97,,,,2026-12-20T16:25:00-05:00,Q,sheet:WR+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jalen McMillan,138000-120042,TB,NO,WR,4800,3.47,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Brian Thomas Jr.,138000-151745,JAX,HOU,WR,5200,1.82,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Mark Andrews,138000-52436,BAL,PIT,TE,5100,3.83,,,,2026-12-20T13:00:00-05:00,,sheet:TE
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Quez Watkins,138000-73687,IND,TEN,WR,4000,3.34,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kalel Mullings,138000-138028,TEN,IND,RB,4000,3.33,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Max Klare,138000-175504,LAR,DAL,TE,4300,2.08,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Daniel Bellinger,138000-90307,TEN,IND,TE,4200,2.43,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Darnell Washington,138000-133477,PIT,BAL,TE,4900,3.29,,,,2026-12-20T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Calvin Ridley,138000-64555,TEN,IND,WR,4500,2.19,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Raheim Sanders,138000-151806,CLE,NYG,RB,5900,10.17,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ja'Kobi Lane,138000-190930,BAL,PIT,WR,5100,3.52,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kayshon Boutte,138000-119653,HOU,JAX,WR,5100,2.88,,,,2026-12-20T13:00:00-05:00,Q,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Xavier Smith,138000-113096,LAR,DAL,WR,4800,2.49,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jahan Dotson,138000-86229,ATL,WAS,WR,4900,4.11,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Rashod Bateman,138000-85845,BAL,PIT,WR,5300,3.99,,,,2026-12-20T13:00:00-05:00,Q,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Alvin Kamara,138000-42104,NO,TB,RB,4900,2.87,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Van Jefferson,138000-64581,WAS,ATL,WR,4300,3.70,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ashton Dulin,138000-104012,IND,TEN,WR,5300,2.88,,,,2026-12-20T13:00:00-05:00,Q,sheet:WR+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jack Bech,138000-151741,LV,DEN,WR,5200,3.90,,,,2026-12-20T16:25:00-05:00,Q,sheet:WR+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jalen McMillan,138000-120042,TB,NO,WR,4800,3.46,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Brian Thomas Jr.,138000-151745,JAX,HOU,WR,5200,1.83,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Mark Andrews,138000-52436,BAL,PIT,TE,5100,3.78,,,,2026-12-20T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Quez Watkins,138000-73687,IND,TEN,WR,4000,3.27,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kalel Mullings,138000-138028,TEN,IND,RB,4000,3.29,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Max Klare,138000-175504,LAR,DAL,TE,4300,2.03,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Daniel Bellinger,138000-90307,TEN,IND,TE,4200,2.37,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Darnell Washington,138000-133477,PIT,BAL,TE,4900,3.23,,,,2026-12-20T13:00:00-05:00,,sheet:TE
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Darnell Mooney,138000-69777,NYG,CLE,WR,4900,0,,,,2026-12-20T13:00:00-05:00,O,sheet:WR:OUT
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Dohnte Meyers,138000-241064,CIN,CAR,WR,4800,3.37,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kevin Coleman Jr.,138000-183828,MIA,GB,WR,4700,3.00,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ameer Abdullah,138000-27229,JAX,HOU,RB,5400,2.78,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Dohnte Meyers,138000-241064,CIN,CAR,WR,4800,2.04,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kevin Coleman Jr.,138000-183828,MIA,GB,WR,4700,3.39,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ameer Abdullah,138000-27229,JAX,HOU,RB,5400,2.72,,,,2026-12-20T13:00:00-05:00,,sheet:RB
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Devin Singletary,138000-70603,NYG,CLE,RB,5100,3.09,,,,2026-12-20T13:00:00-05:00,,sheet:RB
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Phil Mafah,138000-152522,NYG,CLE,RB,4500,3.12,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Simi Fehoko,138000-89613,ARI,NYJ,WR,4800,4.21,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Simi Fehoko,138000-89613,ARI,NYJ,WR,4800,4.31,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jack Endries,138000-175154,CIN,CAR,TE,4400,2.89,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tyrone Tracy Jr.,138000-86153,NYG,CLE,RB,5200,4.52,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Marvin Mims Jr.,138000-120093,DEN,LV,WR,4700,2.81,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Roman Wilson,138000-138037,PIT,BAL,WR,4600,2.82,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Emari Demercado,138000-94579,HOU,JAX,RB,4300,2.41,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Josh Cuevas,138000-183404,BAL,PIT,TE,4600,2.40,,,,2026-12-20T13:00:00-05:00,,sheet:TE
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Max Hurleman,138000-206447,PIT,BAL,RB,4900,2.68,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,John Metchie III,138000-102696,CAR,CIN,WR,4700,1.67,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jaylen Wright,138000-152103,MIA,GB,RB,5300,3.69,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kenyon Sadiq,138000-184873,NYJ,ARI,TE,4700,3.41,,,,2026-12-20T16:05:00-05:00,,sheet:TE+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ben Sinnott,138000-137265,WAS,ATL,TE,4100,2.40,,,,2026-12-20T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tyrone Tracy Jr.,138000-86153,NYG,CLE,RB,5200,4.54,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Marvin Mims Jr.,138000-120093,DEN,LV,WR,4700,1.78,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Roman Wilson,138000-138037,PIT,BAL,WR,4600,2.76,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Emari Demercado,138000-94579,HOU,JAX,RB,4300,2.40,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Josh Cuevas,138000-183404,BAL,PIT,TE,4600,2.37,,,,2026-12-20T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Max Hurleman,138000-206447,PIT,BAL,RB,4900,2.66,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,John Metchie III,138000-102696,CAR,CIN,WR,4700,1.65,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jaylen Wright,138000-152103,MIA,GB,RB,5300,4.21,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kenyon Sadiq,138000-184873,NYJ,ARI,TE,4700,3.39,,,,2026-12-20T16:05:00-05:00,,sheet:TE+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ben Sinnott,138000-137265,WAS,ATL,TE,4100,2.38,,,,2026-12-20T13:00:00-05:00,,sheet:TE
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Sterling Shepard,138000-27477,NYJ,ARI,WR,4300,2.80,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jalen Nailor,138000-92859,LV,DEN,WR,4400,2.97,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jalen Nailor,138000-92859,LV,DEN,WR,4400,2.76,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace1
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jalen Tolbert,138000-88548,MIA,GB,WR,4900,2.46,,,,2026-12-20T13:00:00-05:00,,sheet:WR
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Nate Boerkircher,138000-129422,JAX,HOU,TE,4700,2.39,,,,2026-12-20T13:00:00-05:00,,sheet:TE
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Zay Jones,138000-41305,ARI,NYJ,WR,4600,2.67,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Zachariah Branch,138000-183251,ATL,WAS,WR,5000,3.96,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Drew Sample,138000-56711,CIN,CAR,TE,4200,2.62,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Brevyn Spann-Ford,138000-85842,DAL,LAR,TE,4800,2.81,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Sean Tucker,138000-137059,TB,NO,RB,4700,17.26,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Zachariah Branch,138000-183251,ATL,WAS,WR,5000,3.99,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Drew Sample,138000-56711,CIN,CAR,TE,4200,2.01,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Brevyn Spann-Ford,138000-85842,DAL,LAR,TE,4800,2.76,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Sean Tucker,138000-137059,TB,NO,RB,4700,17.83,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Troy Franklin,138000-151903,DEN,LV,WR,4500,2.40,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kaytron Allen,138000-166896,MIA,GB,RB,5100,5.23,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Davon Booth,138000-185153,IND,TEN,RB,4000,2.58,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kendre Miller,138000-120657,DAL,LAR,RB,5300,2.96,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Isaiah Williams,138000-112041,NYJ,ARI,WR,4700,2.28,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kaytron Allen,138000-166896,MIA,GB,RB,5100,6.34,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Davon Booth,138000-185153,IND,TEN,RB,4000,2.53,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kendre Miller,138000-120657,DAL,LAR,RB,5300,2.93,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Isaiah Williams,138000-112041,NYJ,ARI,WR,4700,2.27,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Josh Williams,138000-110868,TB,NO,RB,4000,7.14,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jake Ferguson,138000-89680,DAL,LAR,TE,4900,2.68,,,,2026-12-20T16:25:00-05:00,Q,sheet:TE+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Colbie Young,138000-178158,CIN,CAR,WR,4500,2.48,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Michael Pittman Jr.,138000-69213,PIT,BAL,WR,5400,2.40,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Robert Henry Jr.,138000-184821,WAS,ATL,RB,4000,1.94,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jake Ferguson,138000-89680,DAL,LAR,TE,4900,2.63,,,,2026-12-20T16:25:00-05:00,Q,sheet:TE+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Colbie Young,138000-178158,CIN,CAR,WR,4500,1.72,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Michael Pittman Jr.,138000-69213,PIT,BAL,WR,5400,2.33,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Robert Henry Jr.,138000-184821,WAS,ATL,RB,4000,2.01,,,,2026-12-20T13:00:00-05:00,,sheet:RB
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tylan Wallace,138000-87515,CLE,NYG,WR,4300,2.38,,,,2026-12-20T13:00:00-05:00,,sheet:WR
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Marlin Klein,138000-177614,HOU,JAX,TE,4000,0,,,,2026-12-20T13:00:00-05:00,O,sheet:TE:OUT
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,DJ Giddens,138000-155293,IND,TEN,RB,4500,2.41,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Adam Trautman,138000-130270,DEN,LV,TE,4300,1.99,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,DJ Giddens,138000-155293,IND,TEN,RB,4500,2.35,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Adam Trautman,138000-130270,DEN,LV,TE,4300,1.93,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace1
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ronnie Rivers,138000-91971,LAR,DAL,RB,4200,2.42,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Elijah Higgins,138000-102986,ARI,NYJ,TE,4000,2.00,,,,2026-12-20T16:05:00-05:00,,sheet:TE+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Elijah Higgins,138000-102986,ARI,NYJ,TE,4000,1.99,,,,2026-12-20T16:05:00-05:00,,sheet:TE+pace1
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Devontez Walker,138000-156527,BAL,PIT,WR,4600,0,,,,2026-12-20T13:00:00-05:00,O,sheet:WR:OUT
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Noah Fant,138000-71705,NO,TB,TE,4700,1.82,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jerome Ford,138000-90533,ARI,NYJ,RB,4200,1.86,,,,2026-12-20T16:05:00-05:00,,sheet:RB+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jashaun Corbin,138000-94864,DAL,LAR,RB,4800,2.29,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Evan Hull,138000-110978,ARI,NYJ,RB,4300,1.78,,,,2026-12-20T16:05:00-05:00,,sheet:RB+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Teagan Quitoriano,138000-93026,ARI,NYJ,TE,4000,1.78,,,,2026-12-20T16:05:00-05:00,,sheet:TE+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Deion Burks,138000-152607,IND,TEN,WR,4400,2.69,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Noah Fant,138000-71705,NO,TB,TE,4700,1.87,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jerome Ford,138000-90533,ARI,NYJ,RB,4200,1.97,,,,2026-12-20T16:05:00-05:00,,sheet:RB+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jashaun Corbin,138000-94864,DAL,LAR,RB,4800,2.22,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Evan Hull,138000-110978,ARI,NYJ,RB,4300,1.87,,,,2026-12-20T16:05:00-05:00,,sheet:RB+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Teagan Quitoriano,138000-93026,ARI,NYJ,TE,4000,1.76,,,,2026-12-20T16:05:00-05:00,,sheet:TE+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Deion Burks,138000-152607,IND,TEN,WR,4400,2.67,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace3
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Travis Hunter,138000-184184,JAX,HOU,WR,5200,1.47,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jaden Bradley,138000-157154,WAS,ATL,WR,4000,1.93,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Khalil Herbert,138000-72412,ATL,WAS,RB,4800,2.12,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jaden Bradley,138000-157154,WAS,ATL,WR,4000,1.81,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Khalil Herbert,138000-72412,ATL,WAS,RB,4800,2.18,,,,2026-12-20T13:00:00-05:00,,sheet:RB
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Brandon Johnson,138000-71241,PIT,BAL,WR,4000,2.09,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,KaVontae Turpin,138000-60957,DAL,LAR,WR,4300,2.20,,,,2026-12-20T16:25:00-05:00,Q,sheet:WR+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Lil'Jordan Humphrey,138000-71031,DEN,LV,WR,4100,2.10,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,KaVontae Turpin,138000-60957,DAL,LAR,WR,4300,2.18,,,,2026-12-20T16:25:00-05:00,Q,sheet:WR+pace3
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Lil'Jordan Humphrey,138000-71031,DEN,LV,WR,4100,2.22,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace1
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Brandon Smith,138000-86125,PIT,BAL,WR,4400,2.05,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Bauer Sharp,138000-158916,TB,NO,TE,4300,2.02,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Bauer Sharp,138000-158916,TB,NO,TE,4300,2.04,,,,2026-12-20T13:00:00-05:00,,sheet:TE+pace2
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Cody Schrader,138000-166095,DEN,LV,RB,4000,2.07,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Nate Adkins,138000-173626,DEN,LV,TE,4100,2.08,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tanner Koziol,138000-167306,JAX,HOU,TE,4300,1.72,,,,2026-12-20T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Nate Adkins,138000-173626,DEN,LV,TE,4100,1.64,,,,2026-12-20T16:25:00-05:00,,sheet:TE+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tanner Koziol,138000-167306,JAX,HOU,TE,4300,1.71,,,,2026-12-20T13:00:00-05:00,,sheet:TE
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kevin Austin Jr.,138000-91055,NO,TB,WR,4000,2.07,,,,2026-12-20T13:00:00-05:00,,sheet:WR+pace2
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Bo Melton,138000-92606,GB,MIA,WR,4800,2.05,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jonnu Smith,138000-48116,GB,MIA,TE,4400,3.69,,,,2026-12-20T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jonnu Smith,138000-48116,GB,MIA,TE,4400,3.74,,,,2026-12-20T13:00:00-05:00,,sheet:TE
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tyler Badie,138000-94887,DEN,LV,RB,4400,2.14,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace1
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Theo Johnson,138000-128810,NYG,CLE,TE,4300,1.91,,,,2026-12-20T13:00:00-05:00,,sheet:TE
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tim Patrick,138000-57091,NYJ,ARI,WR,4100,1.71,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Theo Johnson,138000-128810,NYG,CLE,TE,4300,1.67,,,,2026-12-20T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tim Patrick,138000-57091,NYJ,ARI,WR,4100,1.69,,,,2026-12-20T16:05:00-05:00,,sheet:WR+pace1
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Israel Abanikanda,138000-129219,DAL,LAR,RB,4000,1.95,,,,2026-12-20T16:25:00-05:00,,sheet:RB+pace3
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Zamir White,138000-91578,NO,TB,RB,4000,1.89,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Xavier Gipson,138000-112455,NYG,CLE,WR,4600,1.86,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Zamir White,138000-91578,NO,TB,RB,4000,1.88,,,,2026-12-20T13:00:00-05:00,,sheet:RB+pace2
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Xavier Gipson,138000-112455,NYG,CLE,WR,4600,1.82,,,,2026-12-20T13:00:00-05:00,,sheet:WR
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Dare Ogunbowale,138000-28827,HOU,JAX,RB,4200,1.76,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Skyy Moore,138000-112062,GB,MIA,WR,4500,1.93,,,,2026-12-20T13:00:00-05:00,Q,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Skyy Moore,138000-112062,GB,MIA,WR,4500,1.87,,,,2026-12-20T13:00:00-05:00,Q,sheet:WR
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Foster Moreau,138000-60712,HOU,JAX,TE,4200,1.67,,,,2026-12-20T13:00:00-05:00,,sheet:TE
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jam Miller,138000-166780,ATL,WAS,RB,4300,1.73,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Mark Redman,138000-120035,GB,MIA,TE,4300,1.89,,,,2026-12-20T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jam Miller,138000-166780,ATL,WAS,RB,4300,1.72,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Mark Redman,138000-120035,GB,MIA,TE,4300,1.97,,,,2026-12-20T13:00:00-05:00,,sheet:TE
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Chris Moore,138000-33047,BAL,PIT,WR,4200,1.64,,,,2026-12-20T13:00:00-05:00,,fallback
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Trevor Etienne,138000-172646,CAR,CIN,RB,4400,1.64,,,,2026-12-20T13:00:00-05:00,,props+fallback
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Josh Kelly,138000-109007,HOU,JAX,WR,4000,1.63,,,,2026-12-20T13:00:00-05:00,,sheet:WR
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Chris Blair,138000-147168,ATL,WAS,WR,4300,1.63,,,,2026-12-20T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Chris Blair,138000-147168,ATL,WAS,WR,4300,1.65,,,,2026-12-20T13:00:00-05:00,,sheet:WR
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,David Moore,138000-79987,CAR,CIN,WR,4000,1.61,,,,2026-12-20T13:00:00-05:00,,fallback
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Brycen Tremayne,138000-89627,CAR,CIN,WR,4600,1.59,,,,2026-12-20T13:00:00-05:00,,props+fallback
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Ian Thomas,138000-72515,LV,DEN,TE,4100,1.58,,,,2026-12-20T16:25:00-05:00,,props+fallback
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Will Kacmarek,138000-157490,MIA,GB,TE,4200,1.63,,,,2026-12-20T13:00:00-05:00,Q,sheet:TE
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Carlos Washington Jr.,138000-174148,MIA,GB,RB,4200,2.67,,,,2026-12-20T13:00:00-05:00,,sheet:RB
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Deven Thompkins,138000-94481,LV,DEN,WR,4200,1.94,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace1
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Will Kacmarek,138000-157490,MIA,GB,TE,4200,1.58,,,,2026-12-20T13:00:00-05:00,Q,sheet:TE
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Carlos Washington Jr.,138000-174148,MIA,GB,RB,4200,2.64,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Deven Thompkins,138000-94481,LV,DEN,WR,4200,1.78,,,,2026-12-20T16:25:00-05:00,,sheet:WR+pace1
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Jeremy Ruckert,138000-87815,NYJ,ARI,TE,4100,1.52,,,,2026-12-20T16:05:00-05:00,,fallback
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,James Mitchell,138000-85986,DAL,LAR,TE,4000,1.52,,,,2026-12-20T16:25:00-05:00,,props+fallback
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Thomas Fidone II,138000-152628,NYG,CLE,TE,4100,1.72,,,,2026-12-20T13:00:00-05:00,,sheet:TE
@@ -290,7 +290,7 @@ nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Tahj Brooks,138000-137122,CIN,CAR
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Isaiah Davis,138000-160213,NYJ,ARI,RB,4100,1.23,,,,2026-12-20T16:05:00-05:00,,fallback
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Patrick Ricard,138000-80299,NYG,CLE,RB,4000,1.23,,,,2026-12-20T13:00:00-05:00,,props+fallback
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Charlie Woerner,138000-71351,ATL,WAS,TE,4200,1.17,,,,2026-12-20T13:00:00-05:00,,fallback
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,DJ Herman,138000-159649,MIA,GB,RB,4100,2.00,,,,2026-12-20T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,DJ Herman,138000-159649,MIA,GB,RB,4100,2.01,,,,2026-12-20T13:00:00-05:00,,sheet:RB
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Coleman Owen,138000-201903,GB,MIA,WR,4300,1.17,,,,2026-12-20T13:00:00-05:00,,fallback
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Camden Brown,138000-170769,DAL,LAR,WR,4000,1.16,,,,2026-12-20T16:25:00-05:00,,props+fallback
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Elijah Sarratt,138000-184917,BAL,PIT,WR,4000,1.15,,,,2026-12-20T13:00:00-05:00,,fallback
@@ -319,4 +319,5 @@ nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Cade Stover,138000-111637,HOU,JAX
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Nikko Remigio,138000-91481,HOU,JAX,WR,4200,0.66,,,,2026-12-20T13:00:00-05:00,,fallback
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Colson Yankoff,138000-86800,WAS,ATL,TE,4100,0.6,,,,2026-12-20T13:00:00-05:00,,fallback
 nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Kameron Johnson,138000-201535,TB,NO,WR,4300,0.6,,,,2026-12-20T13:00:00-05:00,,fallback
-nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Quinn Ewers,138000-160938,JAX,HOU,QB,6400,11.64,,,,2026-12-20T13:00:00-05:00,,sheet:QB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Quinn Ewers,138000-160938,JAX,HOU,QB,6400,11.79,,,,2026-12-20T13:00:00-05:00,,sheet:QB
+nfl,FD,nfl-2026-12-20-fd-main,NFL Week 15 Main,Malik Willis,138000-87691,MIA,GB,QB,6600,13.75,,,,2026-12-20T13:00:00-05:00,,sheet:QB
