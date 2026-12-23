@@ -1,0 +1,97 @@
+sport,site,slate_id,slate_name,player_name,player_id,team,opponent,position,salary,projection,ownership,ceiling,floor,game_time,status,basis
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Josh Allen,138331-62239,BUF,DEN,QB,9300,24.40,,,,2026-12-25T16:30:00-05:00,,sheet:QB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Caleb Williams,138331-152113,CHI,GB,QB,8200,20.15,,,,2026-12-25T13:00:00-05:00,,sheet:QB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Jordan Love,138331-69017,GB,CHI,QB,8100,18.39,,,,2026-12-25T13:00:00-05:00,,sheet:QB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Jaxon Smith-Njigba,138331-129458,SEA,LAR,WR,9500,17.75,,,,2026-12-25T20:15:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Bo Nix,138331-102965,DEN,BUF,QB,7200,17.77,,,,2026-12-25T16:30:00-05:00,,sheet:QB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),James Cook,138331-91626,BUF,DEN,RB,8700,16.00,,,,2026-12-25T16:30:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Matthew Golden,138331-166916,GB,CHI,WR,7600,14.11,,,,2026-12-25T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Sam Darnold,138331-63589,SEA,LAR,QB,7300,15.36,,,,2026-12-25T20:15:00-05:00,,sheet:QB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Christian Watson,138331-169776,GB,CHI,WR,8000,14.09,,,,2026-12-25T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Josh Jacobs,138331-72731,GB,CHI,RB,7300,14.19,,,,2026-12-25T13:00:00-05:00,Q,sheet:RB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Blake Corum,138331-137967,LAR,SEA,RB,8100,13.59,,,,2026-12-25T20:15:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Matthew Stafford,138331-6654,LAR,SEA,QB,7400,12.63,,,,2026-12-25T20:15:00-05:00,,sheet:QB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Jonah Coleman,138331-167622,DEN,BUF,RB,7400,12.59,,,,2026-12-25T16:30:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Rome Odunze,138331-120033,CHI,GB,WR,6800,11.41,,,,2026-12-25T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Luther Burden,138331-166092,CHI,GB,WR,6600,11.04,,,,2026-12-25T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Pat Bryant,138331-155551,DEN,BUF,WR,6700,11.13,,,,2026-12-25T16:30:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),DJ Moore,138331-63043,BUF,DEN,WR,6900,10.30,,,,2026-12-25T16:30:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Zach Charbonnet,138331-103376,SEA,LAR,RB,6500,10.56,,,,2026-12-25T20:15:00-05:00,Q,sheet:RB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),D'Andre Swift,138331-91598,CHI,GB,RB,6900,10.49,,,,2026-12-25T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Khalil Shakir,138331-86518,BUF,DEN,WR,6500,9.57,,,,2026-12-25T16:30:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),RJ Harvey,138331-110484,DEN,BUF,RB,5900,8.67,,,,2026-12-25T16:30:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Emanuel Wilson,138331-185861,SEA,LAR,RB,5700,8.69,,,,2026-12-25T20:15:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Kyle Monangai,138331-144102,CHI,GB,RB,6700,8.48,,,,2026-12-25T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Jaylen Waddle,138331-90573,DEN,BUF,WR,5800,8.20,,,,2026-12-25T16:30:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Seahawks,138331-12550,SEA,LAR,DST,4300,6.14,,,,2026-12-25T20:15:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Dalton Kincaid,138331-145558,BUF,DEN,TE,5700,7.20,,,,2026-12-25T16:30:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Kyren Williams,138331-104433,LAR,SEA,RB,6600,6.51,,,,2026-12-25T20:15:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Bears,138331-12527,CHI,GB,DST,3900,5.36,,,,2026-12-25T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Rams,138331-12538,LAR,SEA,DST,4500,4.85,,,,2026-12-25T20:15:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Konata Mumpfield,138331-154000,LAR,SEA,WR,6000,6.28,,,,2026-12-25T20:15:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Packers,138331-12533,GB,CHI,DST,3700,4.11,,,,2026-12-25T13:00:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Colby Parkinson,138331-89588,LAR,SEA,TE,5300,5.80,,,,2026-12-25T20:15:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),AJ Barner,138331-137953,SEA,LAR,TE,5200,5.28,,,,2026-12-25T20:15:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Savion Williams,138331-120642,GB,CHI,WR,5500,5.54,,,,2026-12-25T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Kalif Raymond,138331-70422,CHI,GB,WR,5300,5.64,,,,2026-12-25T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Broncos,138331-12531,DEN,BUF,DST,4400,4.41,,,,2026-12-25T16:30:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Tyler Higbee,138331-47870,LAR,SEA,TE,4800,4.57,,,,2026-12-25T20:15:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Bills,138331-12526,BUF,DEN,DST,4100,3.89,,,,2026-12-25T16:30:00-05:00,,sheet:DST
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Courtland Sutton,138331-57403,DEN,BUF,WR,5200,4.74,,,,2026-12-25T16:30:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Cooper Kupp,138331-79970,SEA,LAR,WR,5700,4.53,,,,2026-12-25T20:15:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Keon Coleman,138331-157467,BUF,DEN,WR,5600,3.52,,,,2026-12-25T16:30:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Colston Loveland,138331-166588,CHI,GB,TE,5500,3.74,,,,2026-12-25T13:00:00-05:00,Q,sheet:TE
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Evan Engram,138331-41872,DEN,BUF,TE,4700,3.83,,,,2026-12-25T16:30:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Rashid Shaheed,138331-170287,SEA,LAR,WR,5100,3.29,,,,2026-12-25T20:15:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Ty Johnson,138331-63050,BUF,DEN,RB,5200,3.75,,,,2026-12-25T16:30:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Jonnu Smith,138331-48116,GB,CHI,TE,4900,3.36,,,,2026-12-25T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Chris Brooks,138331-91488,GB,CHI,RB,5500,3.02,,,,2026-12-25T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Frank Gore,138331-139284,BUF,DEN,RB,4100,3.14,,,,2026-12-25T16:30:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Tutu Atwell,138331-92976,LAR,SEA,WR,5400,2.99,,,,2026-12-25T20:15:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),MarShawn Lloyd,138331-119697,GB,CHI,RB,4700,2.62,,,,2026-12-25T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Alex Bachman,138331-64634,LAR,SEA,WR,4200,2.80,,,,2026-12-25T20:15:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Xavier Smith,138331-113096,LAR,SEA,WR,5000,2.60,,,,2026-12-25T20:15:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Dawson Knox,138331-64585,BUF,DEN,TE,4600,2.69,,,,2026-12-25T16:30:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),CJ Daniels,138331-136172,LAR,SEA,WR,4300,2.58,,,,2026-12-25T20:15:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Salvon Ahmed,138331-86780,CHI,GB,RB,5000,2.63,,,,2026-12-25T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Sam Roush,138331-166253,CHI,GB,TE,4700,2.86,,,,2026-12-25T13:00:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Max Klare,138331-175504,LAR,SEA,TE,4200,2.35,,,,2026-12-25T20:15:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Ronnie Rivers,138331-91971,LAR,SEA,RB,4200,2.33,,,,2026-12-25T20:15:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Marvin Mims,138331-120093,DEN,BUF,WR,4500,2.22,,,,2026-12-25T16:30:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Adam Trautman,138331-130270,DEN,BUF,TE,4500,2.16,,,,2026-12-25T16:30:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Montorie Foster,138331-138220,SEA,LAR,WR,4000,2.20,,,,2026-12-25T20:15:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Trent Sherfield,138331-56059,BUF,DEN,WR,4000,2.09,,,,2026-12-25T16:30:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Kaleb Johnson,138331-168916,GB,CHI,RB,5300,1.85,,,,2026-12-25T13:00:00-05:00,,sheet:RB
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Kaden Davis,138331-170208,CHI,GB,WR,4000,2.00,,,,2026-12-25T13:00:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Kolbe Katsis,138331-243761,DEN,BUF,WR,4000,1.89,,,,2026-12-25T16:30:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Lil'Jordan Humphrey,138331-71031,DEN,BUF,WR,4100,1.78,,,,2026-12-25T16:30:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Skyler Bell,138331-158402,BUF,DEN,WR,4500,1.83,,,,2026-12-25T16:30:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Troy Franklin,138331-151903,DEN,BUF,WR,4900,1.57,,,,2026-12-25T16:30:00-05:00,,sheet:WR
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Cody Schrader,138331-166095,DEN,BUF,RB,4000,1.7,,,,2026-12-25T16:30:00-05:00,,fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Nate Adkins,138331-173626,DEN,BUF,TE,4100,1.84,,,,2026-12-25T16:30:00-05:00,,sheet:TE
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Tyler Badie,138331-94887,DEN,BUF,RB,4300,1.63,,,,2026-12-25T16:30:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Ray Davis,138331-103694,BUF,DEN,RB,4500,1.63,,,,2026-12-25T16:30:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Coleman Owen,138331-201903,GB,CHI,WR,4100,1.62,,,,2026-12-25T13:00:00-05:00,,fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Zavion Thomas,138331-173994,CHI,GB,WR,4500,1.61,,,,2026-12-25T13:00:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Tyrell Shavers,138331-90583,BUF,DEN,WR,4200,1.5,,,,2026-12-25T16:30:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Velus Jones,138331-70661,SEA,LAR,RB,4000,1.46,,,,2026-12-25T20:15:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Bo Melton,138331-92606,GB,CHI,WR,4700,1.46,,,,2026-12-25T13:00:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Mitchell Fraboni,138331-58189,DEN,BUF,TE,4000,1.44,,,,2026-12-25T16:30:00-05:00,,fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Roschon Johnson,138331-103187,CHI,GB,RB,4300,1.4,,,,2026-12-25T13:00:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Mark Redman,138331-120035,GB,CHI,TE,4300,1.4,,,,2026-12-25T13:00:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Qadir Ismail,138331-173518,CHI,GB,TE,4000,1.36,,,,2026-12-25T13:00:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Skyy Moore,138331-112062,GB,CHI,WR,4400,1.27,,,,2026-12-25T13:00:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Brennan Presley,138331-137889,LAR,SEA,WR,4000,1.26,,,,2026-12-25T20:15:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Jackson Hawes,138331-200291,BUF,DEN,TE,4400,1.23,,,,2026-12-25T16:30:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),J. Michael Sturdivant,138331-157973,GB,CHI,WR,4500,1.09,,,,2026-12-25T13:00:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Eric Saubert,138331-79980,SEA,LAR,TE,4200,1.09,,,,2026-12-25T20:15:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Keleki Latu,138331-157975,BUF,DEN,TE,4100,1.06,,,,2026-12-25T16:30:00-05:00,Q,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Hayden Large,138331-184756,CHI,GB,TE,4100,1.06,,,,2026-12-25T13:00:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Jack Stoll,138331-69451,LAR,SEA,TE,4000,1.05,,,,2026-12-25T20:15:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Nick Kallerup,138331-103506,SEA,LAR,TE,4100,1.02,,,,2026-12-25T20:15:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Tory Horton,138331-134837,SEA,LAR,WR,4800,0.97,,,,2026-12-25T20:15:00-05:00,,props
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Adam Prentice,138331-65231,DEN,BUF,RB,4000,0.91,,,,2026-12-25T16:30:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Brady Russell,138331-87844,SEA,LAR,RB,4000,0.65,,,,2026-12-25T20:15:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Jahdae Walker,138331-193004,CHI,GB,WR,4200,0.61,,,,2026-12-25T13:00:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Greg Dortch,138331-69558,BUF,DEN,WR,4200,0.58,,,,2026-12-25T16:30:00-05:00,,props+fallback
+nfl,FD,nfl-2026-12-25-fd-main,NFL Week 16 Fri Main (Christmas),Irvin Charles,138331-64403,SEA,LAR,WR,4000,0.42,,,,2026-12-25T20:15:00-05:00,,props+fallback
