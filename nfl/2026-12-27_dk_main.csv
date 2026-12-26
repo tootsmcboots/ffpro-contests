@@ -1,0 +1,427 @@
+sport,site,slate_id,slate_name,player_name,player_id,team,opponent,position,salary,projection,ownership,ceiling,floor,game_time,status,basis
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Christian McCaffrey,45432268,SF,KC,RB,8500,21.69,,,,2026-12-27T16:25:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Chuba Hubbard,45432270,CAR,PIT,RB,8200,19.76,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kenneth Walker III,45432272,KC,SF,RB,7700,19.62,,,,2026-12-27T16:25:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Bijan Robinson,45432274,ATL,TB,RB,7500,0.00,,,,2026-12-27T13:00:00-05:00,O,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Bucky Irving,45432276,TB,ATL,RB,7400,0.00,,,,2026-12-27T13:00:00-05:00,O,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tetairoa McMillan,45432468,CAR,PIT,WR,7400,16.02,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tony Pollard,45432278,TEN,LV,RB,7200,21.88,,,,2026-12-27T16:05:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Zay Flowers,45432470,BAL,CLE,WR,7200,17.46,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Carnell Tate,45432472,TEN,LV,WR,7100,0.00,,,,2026-12-27T16:05:00-05:00,O,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Brock Purdy,45432211,SF,KC,QB,7000,20.31,,,,2026-12-27T16:25:00-05:00,,sheet:QB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Chris Olave,45432474,NO,ARI,WR,6900,17.13,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Brock Bowers,45432778,LV,TEN,TE,6800,18.70,,,,2026-12-27T16:05:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Bryce Young,45432212,CAR,PIT,QB,6500,16.49,,,,2026-12-27T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Trey McBride,45432780,ARI,NO,TE,6500,16.63,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ashton Jeanty,45432280,LV,TEN,RB,6400,18.06,,,,2026-12-27T16:05:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Drake London,45432476,ATL,TB,WR,6400,0.00,,,,2026-12-27T13:00:00-05:00,O,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Lamar Jackson,45432213,BAL,CLE,QB,6300,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Rhamondre Stevenson,45432282,NE,NYJ,RB,6300,17.12,,,,2026-12-27T13:00:00-05:00,Q,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,George Kittle,45432782,SF,KC,TE,6300,16.25,,,,2026-12-27T16:25:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Derrick Henry,45432284,BAL,CLE,RB,6200,13.39,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Cam Ward,45432214,TEN,LV,QB,6100,19.86,,,,2026-12-27T16:05:00-05:00,,sheet:QB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Omarion Hampton,45432286,LAC,MIA,RB,6100,15.56,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ladd McConkey,45432478,LAC,MIA,WR,6100,14.64,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Patrick Mahomes,45432215,KC,SF,QB,6000,17.88,,,,2026-12-27T16:25:00-05:00,,sheet:QB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jaylen Warren,45432288,PIT,CAR,RB,6000,13.57,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Garrett Wilson,45432480,NYJ,NE,WR,6000,12.60,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Sean Tucker,45432290,TB,ATL,RB,5900,15.81,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tyler Shough,45432216,NO,ARI,QB,5800,0.00,,,,2026-12-27T13:00:00-05:00,O,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Travis Etienne Jr.,45432292,NO,ARI,RB,5800,13.69,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Mike Evans,45432482,SF,KC,WR,5800,0.00,,,,2026-12-27T16:25:00-05:00,O,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Fernando Mendoza,45432217,LV,TEN,QB,5700,21.03,,,,2026-12-27T16:05:00-05:00,,sheet:QB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Emmett Johnson,45432294,KC,SF,RB,5700,4.20,,,,2026-12-27T16:25:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,DK Metcalf,45432484,PIT,CAR,WR,5700,10.05,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Justin Herbert,45432218,LAC,MIA,QB,5600,18.72,,,,2026-12-27T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Braelon Allen,45432296,NYJ,NE,RB,5600,11.60,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Harold Fannin Jr.,45432784,CLE,BAL,TE,5600,12.74,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Baker Mayfield,45432219,TB,ATL,QB,5500,16.03,,,,2026-12-27T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Breece Hall,45432298,NYJ,NE,RB,5500,11.45,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Brian Robinson Jr.,45432300,ATL,TB,RB,5500,14.57,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Deebo Samuel Sr.,45432486,SF,KC,WR,5500,0.00,,,,2026-12-27T16:25:00-05:00,O,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Geno Smith,45432220,NYJ,NE,QB,5400,14.41,,,,2026-12-27T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Dylan Sampson,45432302,CLE,BAL,RB,5400,6.98,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ollie Gordon II,45432304,MIA,LAC,RB,5400,12.44,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jalen Coker,45432488,CAR,PIT,WR,5400,10.79,,,,2026-12-27T13:00:00-05:00,Q,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Travis Kelce,45432786,KC,SF,TE,5400,14.23,,,,2026-12-27T16:25:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Spencer Rattler,45432221,NO,ARI,QB,5300,21.04,,,,2026-12-27T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jeremiyah Love,45432306,ARI,NO,RB,5300,8.74,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,KC Concepcion Jr.,45432490,CLE,BAL,WR,5300,13.06,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Shedeur Sanders,45432222,CLE,BAL,QB,5200,15.80,,,,2026-12-27T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Quinshon Judkins,45432308,CLE,BAL,RB,5200,9.15,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Justice Hill,45432310,BAL,CLE,RB,5200,8.61,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Josh Downs,45432492,KC,SF,WR,5200,8.94,,,,2026-12-27T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tommy DeVito,45432223,NE,NYJ,QB,5100,13.53,,,,2026-12-27T13:00:00-05:00,Q,sheet:QB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tyler Allgeier,45432312,ARI,NO,RB,5100,7.40,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Elic Ayomanor,45432494,TEN,LV,WR,5100,13.19,,,,2026-12-27T16:05:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Malik Willis,45432224,MIA,LAC,QB,5000,15.31,,,,2026-12-27T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Rico Dowdle,45432314,PIT,CAR,RB,5000,8.15,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Raheim Sanders,45432316,CLE,BAL,RB,5000,2.26,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Omar Cooper Jr.,45432496,NYJ,NE,WR,5000,6.10,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Mason Rudolph,45432225,PIT,CAR,QB,4900,0.00,,,,2026-12-27T13:00:00-05:00,O,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Mike Washington Jr.,45432318,LV,TEN,RB,4900,6.80,,,,2026-12-27T16:05:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Josh Williams,45432320,TB,ATL,RB,4900,6.83,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Emeka Egbuka,45432498,TB,ATL,WR,4900,10.38,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Rashee Rice,45432500,KC,SF,WR,4900,9.39,,,,2026-12-27T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Daniel Jones,45432226,ATL,TB,QB,4800,14.14,,,,2026-12-27T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jacoby Brissett,45432227,BAL,CLE,QB,4800,15.81,,,,2026-12-27T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,TreVeyon Henderson,45432322,NE,NYJ,RB,4800,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Alvin Kamara,45432324,NO,ARI,RB,4800,3.27,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Keenan Allen,45432502,SF,KC,WR,4800,10.76,,,,2026-12-27T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,DeMario Douglas,45432504,NE,NYJ,WR,4800,6.04,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Carson Beck,45432228,ARI,NO,QB,4700,14.23,,,,2026-12-27T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kedon Slovis,45432229,ARI,NO,QB,4700,0.00,,,,2026-12-27T13:00:00-05:00,O,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jaylen Wright,45432326,MIA,LAC,RB,4700,3.70,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jonathon Brooks,45432328,CAR,PIT,RB,4700,3.67,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jordyn Tyson,45432506,NO,ARI,WR,4700,10.16,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Harrison Wallace III,45432508,ARI,NO,WR,4700,12.79,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Behren Morton,45432230,NE,NYJ,QB,4600,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Andy Dalton,45432231,ATL,TB,QB,4600,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Bam Knight,45432330,ARI,NO,RB,4600,3.34,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kimani Vidal,45432332,LAC,MIA,RB,4600,4.65,,,,2026-12-27T13:00:00-05:00,Q,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Denzel Boston,45432510,CLE,BAL,WR,4600,8.75,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Quentin Johnston,45432512,LAC,MIA,WR,4600,10.22,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Justin Fields,45432232,KC,SF,QB,4500,0.00,,,,2026-12-27T16:25:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Mac Jones,45432233,SF,KC,QB,4500,0.00,,,,2026-12-27T16:25:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kaelon Black,45432334,SF,KC,RB,4500,5.73,,,,2026-12-27T16:25:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tyjae Spears,45432336,TEN,LV,RB,4500,0.00,,,,2026-12-27T16:05:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tre Tucker,45432514,LV,TEN,WR,4500,8.72,,,,2026-12-27T16:05:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Adonai Mitchell,45432516,NYJ,NE,WR,4500,6.81,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Cade Klubnik,45432234,NYJ,NE,QB,4400,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kaytron Allen,45432338,MIA,LAC,RB,4400,3.31,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Caleb Douglas,45432518,MIA,LAC,WR,4400,10.37,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ted Hurst III,45432520,TB,ATL,WR,4400,9.07,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tommy Tremble,45432788,CAR,PIT,TE,4400,10.35,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Corey Kiner,45432340,NE,NYJ,RB,4300,3.00,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Audric Estime,45432342,NO,ARI,RB,4300,7.43,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,De'Zhaun Stribling,45432522,SF,KC,WR,4300,0.00,,,,2026-12-27T16:25:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Reggie Virgil,45432524,ARI,NO,WR,4300,7.32,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kyle Pitts Sr.,45432790,ATL,TB,TE,4300,11.34,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Nick Singleton,45432344,TEN,LV,RB,4200,0.00,,,,2026-12-27T16:05:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Khalil Herbert,45432346,ATL,TB,RB,4200,4.31,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Germie Bernard,45432526,PIT,CAR,WR,4200,7.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Devaughn Vele,45432528,NO,ARI,WR,4200,7.10,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Keaton Mitchell,45432348,LAC,MIA,RB,4100,3.33,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tre' Harris,45432530,LAC,MIA,WR,4100,0.00,,,,2026-12-27T13:00:00-05:00,O,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Xavier Restrepo,45432532,TEN,LV,WR,4100,14.27,,,,2026-12-27T16:05:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kyle McCord,45432235,MIA,LAC,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jack Strand,45432236,ATL,TB,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Michael Penix Jr.,45432237,ATL,TB,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Dillon Gabriel,45432238,CLE,BAL,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Taylen Green,45432239,CLE,BAL,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Deshaun Watson,45432240,CLE,BAL,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Mitchell Trubisky,45432241,TEN,LV,QB,4000,0.00,,,,2026-12-27T16:05:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Hendon Hooker,45432242,TEN,LV,QB,4000,0.00,,,,2026-12-27T16:05:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Garrett Nussmeier,45432243,KC,SF,QB,4000,0.00,,,,2026-12-27T16:25:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Aidan O'Connell,45432244,LV,TEN,QB,4000,0.00,,,,2026-12-27T16:05:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Brett Rypien,45432245,LV,TEN,QB,4000,0.00,,,,2026-12-27T16:05:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Brady Cook,45432246,MIA,LAC,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Drake Maye,45432247,NE,NYJ,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,O,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Brandon Allen,45432248,NE,NYJ,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Zach Wilson,45432249,NO,ARI,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Will Levis,45432250,NYJ,NE,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Josh Johnson,45432251,ARI,NO,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Joey Aguilar,45432252,ARI,NO,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Gardner Minshew II,45432253,ARI,NO,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Will Howard,45432254,PIT,CAR,QB,4000,14.38,,,,2026-12-27T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Drew Allar,45432255,PIT,CAR,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,DJ Uiagalelei,45432256,LAC,MIA,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jake Browning,45432257,LAC,MIA,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Trey Lance,45432258,LAC,MIA,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kurtis Rourke,45432259,SF,KC,QB,4000,0.00,,,,2026-12-27T16:25:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jalon Daniels,45432260,TB,ATL,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Easton Stick,45432261,TB,ATL,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kenny Pickett,45432262,CAR,PIT,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Haynes King,45432263,CAR,PIT,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Joe Fagnano,45432264,BAL,CLE,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tyler Huntley,45432265,BAL,CLE,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Skylar Thompson,45432266,BAL,CLE,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Austin Reed,45432267,BAL,CLE,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jam Miller,45432350,ATL,TB,RB,4000,4.51,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Trey Sermon,45432352,ATL,TB,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Hassan Haskins,45432354,CLE,BAL,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Michael Burton,45432356,CLE,BAL,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ulysses Bentley IV,45432358,CLE,BAL,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Julius Chestnut,45432360,TEN,LV,RB,4000,0.90,,,,2026-12-27T16:05:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kalel Mullings,45432362,TEN,LV,RB,4000,4.43,,,,2026-12-27T16:05:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Michael Carter,45432364,TEN,LV,RB,4000,4.88,,,,2026-12-27T16:05:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jaydn Ott,45432366,KC,SF,RB,4000,1.91,,,,2026-12-27T16:25:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Brashard Smith,45432368,KC,SF,RB,4000,0.00,,,,2026-12-27T16:25:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Nate Carter,45432370,KC,SF,RB,4000,2.68,,,,2026-12-27T16:25:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ben VanSumeren,45432372,KC,SF,RB,4000,0.00,,,,2026-12-27T16:25:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Dylan Laube,45432374,LV,TEN,RB,4000,2.02,,,,2026-12-27T16:05:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Connor Heyward,45432376,LV,TEN,RB,4000,2.18,,,,2026-12-27T16:05:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Roman Hemby,45432378,LV,TEN,RB,4000,0.00,,,,2026-12-27T16:05:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Owen Wright,45432380,LV,TEN,RB,4000,0.00,,,,2026-12-27T16:05:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Carlos Washington Jr.,45432382,MIA,LAC,RB,4000,2.35,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,De'Von Achane,45432384,MIA,LAC,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,DJ Herman,45432386,MIA,LAC,RB,4000,1.42,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Lan Larison,45432388,NE,NYJ,RB,4000,2.30,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Myles Montgomery,45432390,NE,NYJ,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Reggie Gilliam,45432392,NE,NYJ,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,O,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Terrell Jennings,45432394,NE,NYJ,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Zamir White,45432396,NO,ARI,RB,4000,1.75,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,CJ Donaldson,45432398,NO,ARI,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ty Chandler,45432400,NO,ARI,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jaydon Blue,45432402,NO,ARI,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Isaiah Davis,45432404,NYJ,NE,RB,4000,1.58,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kene Nwangwu,45432406,NYJ,NE,RB,4000,0.91,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Andrew Beck,45432408,NYJ,NE,RB,4000,1.64,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Chip Trayanum,45432410,NYJ,NE,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Al-Jay Henderson,45432412,NYJ,NE,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Evan Hull,45432414,ARI,NO,RB,4000,1.10,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,James Conner,45432416,ARI,NO,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Trey Benson,45432418,ARI,NO,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jerome Ford,45432420,ARI,NO,RB,4000,1.52,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Lew Nichols,45432422,PIT,CAR,RB,4000,1.12,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Eli Heidenreich,45432424,PIT,CAR,RB,4000,2.40,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Travis Homer,45432426,PIT,CAR,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Pierre Strong Jr.,45432428,PIT,CAR,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Riley Nowakowski,45432430,PIT,CAR,RB,4000,0.93,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Gregory Desrosiers,45432432,LAC,MIA,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Alec Ingold,45432434,LAC,MIA,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ian Wheeler,45432436,LAC,MIA,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Amar Johnson,45432438,LAC,MIA,RB,4000,1.27,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jaleel McLaughlin,45432440,LAC,MIA,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Scott Matlock,45432442,LAC,MIA,RB,4000,1.15,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jordan James,45432444,SF,KC,RB,4000,2.24,,,,2026-12-27T16:25:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Isaac Guerendo,45432446,SF,KC,RB,4000,0.00,,,,2026-12-27T16:25:00-05:00,O,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Sincere McCormick,45432448,SF,KC,RB,4000,0.00,,,,2026-12-27T16:25:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kyle Juszczyk,45432450,SF,KC,RB,4000,3.28,,,,2026-12-27T16:25:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kenny Gainwell,45432452,TB,ATL,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Craig Reynolds,45432454,TB,ATL,RB,4000,0.31,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Trevor Etienne,45432456,CAR,PIT,RB,4000,2.46,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Anthony Tyus III,45432458,CAR,PIT,RB,4000,0.98,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ahmani Marshall,45432460,CAR,PIT,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Rasheen Ali,45432462,BAL,CLE,RB,4000,2.36,,,,2026-12-27T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Adam Randall,45432464,BAL,CLE,RB,4000,0.34,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Lucas Scott,45432466,BAL,CLE,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jack Bech,45432534,LV,TEN,WR,4000,5.86,,,,2026-12-27T16:05:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Mack Hollins,45432536,NE,NYJ,WR,4000,8.22,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Hunter Henry,45432792,NE,NYJ,TE,4000,8.09,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Cooper Rush,45500932,PIT,CAR,QB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:QB:backup
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Anderson Castle,45500933,TB,ATL,RB,4000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Chris Godwin Jr.,45432538,TB,ATL,WR,3900,4.22,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jahan Dotson,45432540,ATL,TB,WR,3900,8.49,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Mark Andrews,45432794,BAL,CLE,TE,3900,6.71,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Romeo Doubs,45432542,NE,NYJ,WR,3800,5.83,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Demarcus Robinson,45432544,SF,KC,WR,3800,4.82,,,,2026-12-27T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jalen McMillan,45432546,TB,ATL,WR,3800,6.98,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Cade Otton,45432796,TB,ATL,TE,3800,7.25,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Xavier Worthy,45432548,KC,SF,WR,3700,3.54,,,,2026-12-27T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ja'Kobi Lane,45432550,BAL,CLE,WR,3700,8.16,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Chris Bell,45432552,MIA,LAC,WR,3700,7.54,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Gunnar Helm,45432798,TEN,LV,TE,3700,12.80,,,,2026-12-27T16:05:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Michael Pittman Jr.,45432554,PIT,CAR,WR,3600,2.71,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kevin Coleman Jr.,45432556,MIA,LAC,WR,3600,3.90,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Calvin Ridley,45432558,TEN,LV,WR,3600,6.52,,,,2026-12-27T16:05:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Juwan Johnson,45432800,NO,ARI,TE,3600,9.00,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jalen Nailor,45432560,LV,TEN,WR,3500,5.32,,,,2026-12-27T16:05:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Simi Fehoko,45432562,ARI,NO,WR,3500,5.10,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jordan Watkins,45432564,SF,KC,WR,3500,8.09,,,,2026-12-27T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Pat Freiermuth,45432802,PIT,CAR,TE,3500,6.86,,,,2026-12-27T13:00:00-05:00,Q,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Zachariah Branch,45432566,ATL,TB,WR,3400,9.16,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Cyrus Allen,45432568,KC,SF,WR,3400,4.51,,,,2026-12-27T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,John Metchie III,45432570,CAR,PIT,WR,3400,2.83,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Darren Waller,45432804,CAR,PIT,TE,3400,3.06,,,,2026-12-27T13:00:00-05:00,D,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Patriots,45432962,NE,NYJ,DST,3400,6.89,,,,2026-12-27T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jerry Jeudy,45432572,CLE,BAL,WR,3300,4.58,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Brandin Cooks,45432574,SF,KC,WR,3300,2.95,,,,2026-12-27T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Efton Chism III,45432576,NE,NYJ,WR,3300,3.98,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,David Njoku,45432806,LAC,MIA,TE,3300,6.10,,,,2026-12-27T13:00:00-05:00,Q,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,49ers,45432963,SF,KC,DST,3300,6.06,,,,2026-12-27T16:25:00-05:00,,sheet:DST
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Roman Wilson,45432578,PIT,CAR,WR,3200,1.79,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Rashod Bateman,45432580,BAL,CLE,WR,3200,0.00,,,,2026-12-27T13:00:00-05:00,O,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Chris Blair,45432582,ATL,TB,WR,3200,3.70,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Greg Dulcich,45432808,MIA,LAC,TE,3200,6.98,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Saints,45432964,NO,ARI,DST,3200,9.29,,,,2026-12-27T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Derius Davis,45432584,LAC,MIA,WR,3100,2.32,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kyle Williams,45432586,NE,NYJ,WR,3100,3.08,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jacob Cowing,45432588,SF,KC,WR,3100,1.76,,,,2026-12-27T16:25:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Mason Taylor,45432810,NYJ,NE,TE,3100,6.11,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Buccaneers,45432965,TB,ATL,DST,3100,7.67,,,,2026-12-27T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Devontez Walker,45432590,BAL,CLE,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jalen Tolbert,45432592,MIA,LAC,WR,3000,3.03,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Olamide Zaccheaus,45432594,ATL,TB,WR,3000,3.18,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Antwane Wells Jr.,45432596,ATL,TB,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Dylan Drummond,45432598,ATL,TB,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Vinny Anthony II,45432600,ATL,TB,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tylan Wallace,45432602,CLE,BAL,WR,3000,2.38,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Malachi Corley,45432604,CLE,BAL,WR,3000,1.41,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Dillon Bell,45432606,CLE,BAL,WR,3000,0.13,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jimmy Horn Jr.,45432608,CLE,BAL,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Isaiah Bond,45432610,CLE,BAL,WR,3000,1.47,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Xavier Guillory,45432612,CLE,BAL,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,K.J. Osborn,45432614,TEN,LV,WR,3000,1.43,,,,2026-12-27T16:05:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Wan'Dale Robinson,45432616,TEN,LV,WR,3000,0.00,,,,2026-12-27T16:05:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Chimere Dike,45432618,TEN,LV,WR,3000,0.00,,,,2026-12-27T16:05:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,James Proche II,45432620,TEN,LV,WR,3000,0.00,,,,2026-12-27T16:05:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jamari Thrash,45432622,TEN,LV,WR,3000,0.00,,,,2026-12-27T16:05:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tyren Montgomery,45432624,TEN,LV,WR,3000,0.00,,,,2026-12-27T16:05:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Andrew Armstrong,45432626,KC,SF,WR,3000,1.71,,,,2026-12-27T16:25:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jalen Royals,45432628,KC,SF,WR,3000,0.00,,,,2026-12-27T16:25:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tyquan Thornton,45432630,KC,SF,WR,3000,0.00,,,,2026-12-27T16:25:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jeff Caldwell,45432632,KC,SF,WR,3000,0.00,,,,2026-12-27T16:25:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jimmy Holiday,45432634,KC,SF,WR,3000,0.00,,,,2026-12-27T16:25:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Omari Evans,45432636,KC,SF,WR,3000,0.00,,,,2026-12-27T16:25:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Justin Watson,45432638,KC,SF,WR,3000,3.96,,,,2026-12-27T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Cameron Ross,45432640,KC,SF,WR,3000,0.00,,,,2026-12-27T16:25:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Dareke Young,45432642,LV,TEN,WR,3000,1.08,,,,2026-12-27T16:05:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Deven Thompkins,45432644,LV,TEN,WR,3000,1.76,,,,2026-12-27T16:05:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Malik Benson,45432646,LV,TEN,WR,3000,1.36,,,,2026-12-27T16:05:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Dont'e Thornton Jr.,45432648,LV,TEN,WR,3000,0.24,,,,2026-12-27T16:05:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jason Brownlee,45432650,LV,TEN,WR,3000,0.00,,,,2026-12-27T16:05:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jalen Reagor,45432652,MIA,LAC,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,O,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Malik Washington,45432654,MIA,LAC,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Will Sheppard,45432656,MIA,LAC,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,AJ Henning,45432658,MIA,LAC,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Brady Boyd,45432660,MIA,LAC,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,A.J. Brown,45432662,NE,NYJ,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,IR,inactive
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Chandler Brayboy,45432664,NE,NYJ,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kyle Dixon,45432666,NE,NYJ,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ryan Miller,45432668,NE,NYJ,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Barion Brown,45432670,NO,ARI,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,O,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Cedric Tillman,45432672,NO,ARI,WR,3000,1.59,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Bryce Lance,45432674,NO,ARI,WR,3000,1.40,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jalen Cropper,45432676,NO,ARI,WR,3000,0.60,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Mason Tipton,45432678,NO,ARI,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,O,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kyrese Rowan,45432680,NO,ARI,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kevin Austin Jr.,45432682,NO,ARI,WR,3000,1.89,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Isaiah Williams,45432684,NYJ,NE,WR,3000,2.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tim Patrick,45432686,NYJ,NE,WR,3000,1.65,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Malik McClain,45432688,NYJ,NE,WR,3000,0.59,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Arian Smith,45432690,NYJ,NE,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Joseph Manjack,45432692,NYJ,NE,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jamaal Pritchett,45432694,NYJ,NE,WR,3000,1.62,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Sterling Shepard,45432696,NYJ,NE,WR,3000,2.20,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Phillip Dorsett II,45432698,ARI,NO,WR,3000,1.24,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ke'Shawn Williams,45432700,ARI,NO,WR,3000,0.71,,,,2026-12-27T13:00:00-05:00,Q,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Michael Wilson,45432702,ARI,NO,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kendrick Bourne,45432704,ARI,NO,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jalen Brooks,45432706,ARI,NO,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ronnie Bell,45432708,ARI,NO,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Zay Jones,45432710,ARI,NO,WR,3000,1.92,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Bub Means,45432712,ARI,NO,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Max Hurleman,45432714,PIT,CAR,WR,3000,2.67,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kaden Wetjen,45432716,PIT,CAR,WR,3000,1.05,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ben Skowronek,45432718,PIT,CAR,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Cole Burgess,45432720,PIT,CAR,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Brandon Smith,45432722,PIT,CAR,WR,3000,2.30,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Isaiah Hodgins,45432724,PIT,CAR,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Brandon Johnson,45432726,PIT,CAR,WR,3000,2.33,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,KeAndre Lambert-Smith,45432728,LAC,MIA,WR,3000,2.25,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Brenen Thompson,45432730,LAC,MIA,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tejhaun Palmer,45432732,LAC,MIA,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Theo Wease Jr.,45432734,LAC,MIA,WR,3000,2.41,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Luke Grimm,45432736,LAC,MIA,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Christian Kirk,45432738,SF,KC,WR,3000,0.00,,,,2026-12-27T16:25:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Wesley Grimes,45432740,SF,KC,WR,3000,0.00,,,,2026-12-27T16:25:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ricky Pearsall,45432742,SF,KC,WR,3000,0.00,,,,2026-12-27T16:25:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Will Pauling,45432744,SF,KC,WR,3000,0.00,,,,2026-12-27T16:25:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,KhaDarel Hodge,45432746,SF,KC,WR,3000,2.89,,,,2026-12-27T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tez Johnson,45432748,TB,ATL,WR,3000,4.09,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kameron Johnson,45432750,TB,ATL,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Garrett Greene,45432752,TB,ATL,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Eric Rivers Jr.,45432754,TB,ATL,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,David Sills V,45432756,TB,ATL,WR,3000,3.53,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Dean Patterson IV,45432758,TB,ATL,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Brycen Tremayne,45432760,CAR,PIT,WR,3000,1.25,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,David Moore,45432762,CAR,PIT,WR,3000,0.86,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Xavier Legette,45432764,CAR,PIT,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Chris Brazzell II,45432766,CAR,PIT,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:WR:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ja'seem Reed,45432768,CAR,PIT,WR,3000,1.54,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Casey Washington,45432770,CAR,PIT,WR,3000,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Elijah Sarratt,45432772,BAL,CLE,WR,3000,2.90,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Devin Duvernay,45432774,BAL,CLE,WR,3000,1.65,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Chris Moore,45432776,BAL,CLE,WR,3000,3.31,,,,2026-12-27T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Eli Raridon,45432812,NE,NYJ,TE,3000,6.01,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Darnell Washington,45432814,PIT,CAR,TE,3000,4.14,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Chargers,45432966,LAC,MIA,DST,3000,8.14,,,,2026-12-27T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Gage Larvadain,45491382,BAL,CLE,WR,3000,1.81,,,,2026-12-27T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Cameron Dorner,45491384,TEN,LV,WR,3000,0.00,,,,2026-12-27T16:05:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kenyon Sadiq,45432816,NYJ,NE,TE,2900,5.59,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Noah Gray,45432818,KC,SF,TE,2900,4.37,,,,2026-12-27T16:25:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ravens,45432967,BAL,CLE,DST,2900,9.03,,,,2026-12-27T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Michael Mayer,45432820,LV,TEN,TE,2800,0.00,,,,2026-12-27T16:05:00-05:00,O,sheet:TE:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Charlie Kolar,45432822,LAC,MIA,TE,2800,4.60,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Raiders,45432968,LV,TEN,DST,2800,6.39,,,,2026-12-27T16:05:00-05:00,,sheet:DST
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Mitchell Evans,45432824,CAR,PIT,TE,2700,4.18,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Daniel Bellinger,45432826,TEN,LV,TE,2700,3.63,,,,2026-12-27T16:05:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Browns,45432969,CLE,BAL,DST,2700,7.67,,,,2026-12-27T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Chiefs,45432970,KC,SF,DST,2700,5.72,,,,2026-12-27T16:25:00-05:00,,sheet:DST
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Noah Fant,45432828,NO,ARI,TE,2600,3.62,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Oronde Gadsden II,45432830,LAC,MIA,TE,2600,2.88,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Panthers,45432971,CAR,PIT,DST,2600,6.95,,,,2026-12-27T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jets,45432972,NYJ,NE,DST,2600,8.03,,,,2026-12-27T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Josh Cuevas,45432832,BAL,CLE,TE,2500,3.79,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Charlie Woerner,45432834,ATL,TB,TE,2500,2.36,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Austin Hooper,45432836,ATL,TB,TE,2500,2.74,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Nick Muse,45432838,ATL,TB,TE,2500,1.26,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,E.J. Jenkins,45432840,ATL,TB,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Blake Whiteheart,45432842,CLE,BAL,TE,2500,1.26,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Carsen Ryan,45432844,CLE,BAL,TE,2500,1.66,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Zaire Mitchell-Paden,45432846,CLE,BAL,TE,2500,0.67,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Joe Royer,45432848,CLE,BAL,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,O,sheet:TE:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,David Martin-Robinson,45432850,TEN,LV,TE,2500,1.69,,,,2026-12-27T16:05:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Kylen Granson,45432852,TEN,LV,TE,2500,1.96,,,,2026-12-27T16:05:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jaren Kanak,45432854,TEN,LV,TE,2500,0.00,,,,2026-12-27T16:05:00-05:00,IR,sheet:TE:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Joel Wilson,45432856,TEN,LV,TE,2500,0.00,,,,2026-12-27T16:05:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jake Briningstool,45432858,KC,SF,TE,2500,1.61,,,,2026-12-27T16:25:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,John FitzPatrick,45432860,KC,SF,TE,2500,0.00,,,,2026-12-27T16:25:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jared Wiley,45432862,KC,SF,TE,2500,0.00,,,,2026-12-27T16:25:00-05:00,IR,sheet:TE:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,John Michael Gyllenborg,45432864,KC,SF,TE,2500,0.00,,,,2026-12-27T16:25:00-05:00,IR,sheet:TE:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,James Winchester,45432866,KC,SF,TE,2500,3.13,,,,2026-12-27T16:25:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Thomas Odukoya,45432868,KC,SF,TE,2500,0.00,,,,2026-12-27T16:25:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ian Thomas,45432870,LV,TEN,TE,2500,2.84,,,,2026-12-27T16:05:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Carter Runyon,45432872,LV,TEN,TE,2500,2.32,,,,2026-12-27T16:05:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Patrick Gurd,45432874,LV,TEN,TE,2500,0.00,,,,2026-12-27T16:05:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Will Kacmarek,45432876,MIA,LAC,TE,2500,2.03,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Justin Joly,45432878,MIA,LAC,TE,2500,0.11,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Seydou Traore,45432880,MIA,LAC,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:TE:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Cole Turner,45432882,MIA,LAC,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:TE:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jameson Geers,45432884,MIA,LAC,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tre Watson,45432886,MIA,LAC,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Cameron Latu,45432888,NE,NYJ,TE,2500,0.91,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Julian Hill,45432890,NE,NYJ,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:TE:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Lance Mason,45432892,NE,NYJ,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Oscar Delp,45432894,NO,ARI,TE,2500,1.14,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Moliki Matavao,45432896,NO,ARI,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:TE:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Evan Svoboda,45432898,NO,ARI,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Patrick Murtagh,45432900,NO,ARI,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Treyton Welch,45432902,NO,ARI,TE,2500,1.23,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Zach Wood,45432904,NO,ARI,TE,2500,1.14,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jeremy Ruckert,45432906,NYJ,NE,TE,2500,1.61,,,,2026-12-27T13:00:00-05:00,Q,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jelani Woods,45432908,NYJ,NE,TE,2500,1.27,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Elijah Higgins,45432910,ARI,NO,TE,2500,2.12,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Hunter Long,45432912,ARI,NO,TE,2500,0.97,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Teagan Quitoriano,45432914,ARI,NO,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:TE:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Shawn Bowman,45432916,ARI,NO,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Tip Reiman,45432918,ARI,NO,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,O,sheet:TE:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Robert Tonyan,45432920,PIT,CAR,TE,2500,1.41,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Lake McRee,45432922,ARI,NO,TE,2500,0.22,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Patrick Herbert,45432924,LAC,MIA,TE,2500,1.76,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Luke Farrell,45432926,SF,KC,TE,2500,1.80,,,,2026-12-27T16:25:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Brayden Willis,45432928,SF,KC,TE,2500,0.56,,,,2026-12-27T16:25:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jake Tonges,45432930,SF,KC,TE,2500,0.00,,,,2026-12-27T16:25:00-05:00,IR,sheet:TE:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Khalil Dinkins,45432932,SF,KC,TE,2500,0.00,,,,2026-12-27T16:25:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Josiah Deguara,45432934,SF,KC,TE,2500,0.00,,,,2026-12-27T16:25:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Bauer Sharp,45432936,TB,ATL,TE,2500,3.21,,,,2026-12-27T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Payne Durham,45432938,TB,ATL,TE,2500,1.96,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ko Kieft,45432940,TB,ATL,TE,2500,1.47,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Evan Deckers,45432942,TB,ATL,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,CJ Dippre,45432944,TB,ATL,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ja'Tavion Sanders,45432946,CAR,PIT,TE,2500,1.49,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Feleipe Franks,45432948,CAR,PIT,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:TE:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Messiah Swinson,45432950,CAR,PIT,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Joshua Simon,45432952,CAR,PIT,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Matt Hibner,45432954,BAL,CLE,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Nick Vannett,45432956,BAL,CLE,TE,2500,0.27,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Durham Smythe,45432958,BAL,CLE,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,IR,sheet:TE:OUT
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Ty Pezza,45432960,BAL,CLE,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Falcons,45432973,ATL,TB,DST,2500,7.32,,,,2026-12-27T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Steelers,45432974,PIT,CAR,DST,2500,6.84,,,,2026-12-27T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,RJ Maryland,45500935,PIT,CAR,TE,2500,0.00,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Jack Westover,45500937,NE,NYJ,TE,2500,0.13,,,,2026-12-27T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Cardinals,45432975,ARI,NO,DST,2400,6.37,,,,2026-12-27T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Titans,45432976,TEN,LV,DST,2300,5.28,,,,2026-12-27T16:05:00-05:00,,sheet:DST
+nfl,DK,nfl-2026-12-27-dk-main,NFL Week 16 Main,Dolphins,45432977,MIA,LAC,DST,2200,6.88,,,,2026-12-27T13:00:00-05:00,,sheet:DST

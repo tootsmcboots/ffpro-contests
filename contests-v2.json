@@ -2,15 +2,15 @@
   "version": 2,
   "slates": [
     {
-      "id": "nfl-2026-12-25-main",
+      "id": "nfl-2026-12-27-main",
       "sport": "nfl",
-      "name": "NFL Friday Main · Dec 25",
+      "name": "NFL Week 16 Main · Dec 27",
       "main": true,
-      "lock": "2026-12-25T13:00:00-05:00",
+      "lock": "2026-12-27T13:00:00-05:00",
       "format": "csv",
       "files": {
-        "draftkings": "nfl/2026-12-25_dk_main.csv",
-        "fanduel": "nfl/2026-12-25_fd_main.csv"
+        "draftkings": "nfl/2026-12-27_dk_main.csv",
+        "fanduel": "nfl/2026-12-27_fd_main.csv"
       }
     },
     {
