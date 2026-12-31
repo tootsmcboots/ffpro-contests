@@ -32,7 +32,8 @@
       "lock": "2026-12-31T20:15:00-05:00",
       "format": "csv",
       "files": {
-        "draftkings": "nfl/2026-12-31_dk_sd_bal-cin.csv"
+        "draftkings": "nfl/2026-12-31_dk_sd_bal-cin.csv",
+        "fanduel": "nfl/2026-12-31_fd_sd_bal-cin.csv"
       },
       "upload_header": {
         "draftkings": [
@@ -42,6 +43,14 @@
           "FLEX",
           "FLEX",
           "FLEX"
+        ],
+        "fanduel": [
+          "MVP - 1.5X Points",
+          "AnyFLEX",
+          "AnyFLEX",
+          "AnyFLEX",
+          "AnyFLEX",
+          "AnyFLEX"
         ]
       }
     }
