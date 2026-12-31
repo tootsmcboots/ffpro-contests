@@ -1,0 +1,55 @@
+sport,site,slate_id,slate_name,player_name,player_id,team,opponent,position,salary,projection,ownership,ceiling,floor,game_time,status,basis,slate_type,cpt_player_id,cpt_salary,cpt_ownership
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Joe Burrow,45518756,CIN,BAL,QB,10800,24.02,66.7,,,2026-12-31T20:15:00-05:00,,sheet:QB,showdown,45518809,16200,41.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Ja'Marr Chase,45518755,CIN,BAL,WR,11200,21.51,47.8,,,2026-12-31T20:15:00-05:00,,sheet:WR,showdown,45518808,16800,20.5
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Zay Flowers,45518757,BAL,CIN,WR,9800,16.93,31.1,,,2026-12-31T20:15:00-05:00,,sheet:WR,showdown,45518810,14700,7.1
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Tee Higgins,45518758,CIN,BAL,WR,9600,16.60,30.4,,,2026-12-31T20:15:00-05:00,,sheet:WR,showdown,45518811,14400,6.6
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Jacoby Brissett,45518759,BAL,CIN,QB,9200,15.97,29.1,,,2026-12-31T20:15:00-05:00,,sheet:QB,showdown,45518812,13800,5.8
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Chase Brown,45518760,CIN,BAL,RB,9000,14.17,23.6,,,2026-12-31T20:15:00-05:00,,sheet:RB,showdown,45518813,13500,3.6
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Ja'Kobi Lane,45518771,BAL,CIN,WR,5800,10.98,21.9,,,2026-12-31T20:15:00-05:00,,sheet:WR,showdown,45518824,8700,2.2
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Justice Hill,45518763,BAL,CIN,RB,7400,10.81,17.4,,,2026-12-31T20:15:00-05:00,,sheet:RB,showdown,45518816,11100,1.7
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Derrick Henry,45518764,BAL,CIN,RB,7200,10.09,16.1,,,2026-12-31T20:15:00-05:00,,sheet:RB,showdown,45518817,10800,1.4
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Evan McPherson,45518773,CIN,BAL,K,5000,9.64,20.2,,,2026-12-31T20:15:00-05:00,,sheet:K,showdown,45518826,7500,1.7
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Samaje Perine,45518762,CIN,BAL,RB,8000,8.95,12.8,,,2026-12-31T20:15:00-05:00,,sheet:RB,showdown,45518815,12000,1.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Tyler Loop,45518775,BAL,CIN,K,4600,8.75,18.7,,,2026-12-31T20:15:00-05:00,,sheet:K,showdown,45518828,6900,1.4
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Bengals,45518772,CIN,BAL,DST,5400,7.34,12.9,,,2026-12-31T20:15:00-05:00,,sheet:DST,showdown,45518825,8100,0.8
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Mark Andrews,45518774,BAL,CIN,TE,4800,7.27,13.8,,,2026-12-31T20:15:00-05:00,,sheet:TE,showdown,45518827,7200,0.8
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Mike Gesicki,45518776,CIN,BAL,TE,4400,5.48,10.6,,,2026-12-31T20:15:00-05:00,,sheet:TE,showdown,45518829,6600,0.5
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Matt Hibner,45518781,BAL,CIN,TE,2800,3.81,9.5,,,2026-12-31T20:15:00-05:00,,sheet:TE,showdown,45518834,4200,0.3
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Ravens,45518778,BAL,CIN,DST,3600,3.65,8.3,,,2026-12-31T20:15:00-05:00,,sheet:DST,showdown,45518831,5400,0.3
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Kendall Milton,45518787,CIN,BAL,RB,1400,3.61,9.1,,,2026-12-31T20:15:00-05:00,,sheet:RB,showdown,45518840,2100,0.3
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Andrei Iosivas,45518780,CIN,BAL,WR,3000,3.59,9.0,,,2026-12-31T20:15:00-05:00,,sheet:WR,showdown,45518833,4500,0.3
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Dohnte Meyers,45518783,CIN,BAL,WR,2200,3.46,8.8,,,2026-12-31T20:15:00-05:00,,sheet:WR,showdown,45518836,3300,0.3
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Josh Cuevas,45518786,BAL,CIN,TE,1600,3.41,8.7,,,2026-12-31T20:15:00-05:00,,sheet:TE,showdown,45518839,2400,0.3
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Jack Endries,45518788,CIN,BAL,TE,1200,3.33,8.5,,,2026-12-31T20:15:00-05:00,,sheet:TE,showdown,45518841,1800,0.3
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Chris Moore,45518796,BAL,CIN,WR,200,3.29,8.4,,,2026-12-31T20:15:00-05:00,,sheet:WR,showdown,45518849,300,0.3
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Drew Sample,45518782,CIN,BAL,TE,2400,3.24,8.3,,,2026-12-31T20:15:00-05:00,,sheet:TE,showdown,45518835,3600,0.3
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Colbie Young,45518784,CIN,BAL,WR,2000,2.50,7.0,,,2026-12-31T20:15:00-05:00,,sheet:WR,showdown,45518837,3000,0.2
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Mitch Tinsley,45518785,CIN,BAL,WR,1800,1.98,6.2,,,2026-12-31T20:15:00-05:00,,sheet:WR,showdown,45518838,2700,0.2
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Elijah Sarratt,45518779,BAL,CIN,WR,3200,1.68,5.6,,,2026-12-31T20:15:00-05:00,,sheet:WR,showdown,45518832,4800,0.1
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Tahj Brooks,45518777,CIN,BAL,RB,4000,0.80,4.5,,,2026-12-31T20:15:00-05:00,,sheet:RB,showdown,45518830,6000,0.1
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Gage Larvadain,45518790,BAL,CIN,WR,800,0.55,4.4,,,2026-12-31T20:15:00-05:00,,sheet:WR,showdown,45518843,1200,0.1
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Devin Duvernay,45518789,BAL,CIN,WR,1000,0.42,4.2,,,2026-12-31T20:15:00-05:00,,sheet:WR,showdown,45518842,1500,0.1
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Cam Grandy,45518791,CIN,BAL,TE,600,0.38,4.2,,,2026-12-31T20:15:00-05:00,,sheet:TE,showdown,45518844,900,0.1
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Rasheen Ali,45518792,BAL,CIN,RB,400,0.33,4.1,,,2026-12-31T20:15:00-05:00,,sheet:RB,showdown,45518845,600,0.1
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Nick Vannett,45518807,BAL,CIN,TE,200,0.26,4.1,,,2026-12-31T20:15:00-05:00,,sheet:TE,showdown,45518860,300,0.1
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Adam Randall,45518793,BAL,CIN,RB,200,0.17,4.0,,,2026-12-31T20:15:00-05:00,,sheet:RB,showdown,45518846,300,0.1
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Joe Flacco,45518761,CIN,BAL,QB,8800,0.00,0.0,,,2026-12-31T20:15:00-05:00,,sheet:QB:backup,showdown,45518814,13200,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Austin Reed,45518767,BAL,CIN,QB,6000,0.00,0.0,,,2026-12-31T20:15:00-05:00,,sheet:QB:backup,showdown,45518820,9000,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Joe Fagnano,45518769,BAL,CIN,QB,6000,0.00,0.0,,,2026-12-31T20:15:00-05:00,,sheet:QB:backup,showdown,45518822,9000,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Lamar Jackson,45518765,BAL,CIN,QB,6000,0.00,0.0,,,2026-12-31T20:15:00-05:00,IR,sheet:QB:OUT,showdown,45518818,9000,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Sean Clifford,45518766,CIN,BAL,QB,6000,0.00,0.0,,,2026-12-31T20:15:00-05:00,,sheet:QB:backup,showdown,45518819,9000,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Skylar Thompson,45518770,BAL,CIN,QB,6000,0.00,0.0,,,2026-12-31T20:15:00-05:00,IR,sheet:QB:OUT,showdown,45518823,9000,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Tyler Huntley,45518768,BAL,CIN,QB,6000,0.00,0.0,,,2026-12-31T20:15:00-05:00,IR,sheet:QB:OUT,showdown,45518821,9000,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Caden Prieskorn,45518806,CIN,BAL,TE,200,0.00,0.0,,,2026-12-31T20:15:00-05:00,,sheet:TE,showdown,45518859,300,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Devontez Walker,45518798,BAL,CIN,WR,200,0.00,0.0,,,2026-12-31T20:15:00-05:00,IR,sheet:WR:OUT,showdown,45518851,300,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Durham Smythe,45518804,BAL,CIN,TE,200,0.00,0.0,,,2026-12-31T20:15:00-05:00,IR,sheet:TE:OUT,showdown,45518857,300,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Erick All Jr.,45518803,CIN,BAL,TE,200,0.00,0.0,,,2026-12-31T20:15:00-05:00,IR,sheet:TE:OUT,showdown,45518856,300,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Jordan Moore,45518799,CIN,BAL,WR,200,0.00,0.0,,,2026-12-31T20:15:00-05:00,,sheet:WR,showdown,45518852,300,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Kentrel Bullock,45518795,CIN,BAL,RB,200,0.00,0.0,,,2026-12-31T20:15:00-05:00,,sheet:RB,showdown,45518848,300,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Lucas Scott,45518794,BAL,CIN,RB,200,0.00,0.0,,,2026-12-31T20:15:00-05:00,,sheet:RB,showdown,45518847,300,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Noah Thomas,45518800,CIN,BAL,WR,200,0.00,0.0,,,2026-12-31T20:15:00-05:00,,sheet:WR,showdown,45518853,300,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Octavian Smith Jr.,45560753,BAL,CIN,WR,200,0.00,0.0,,,2026-12-31T20:15:00-05:00,,sheet:WR,showdown,45560754,300,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Rashod Bateman,45518797,BAL,CIN,WR,200,0.00,0.0,,,2026-12-31T20:15:00-05:00,O,sheet:WR:OUT,showdown,45518850,300,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Tanner Hudson,45518802,CIN,BAL,TE,200,0.00,0.0,,,2026-12-31T20:15:00-05:00,IR,sheet:TE:OUT,showdown,45518855,300,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,Ty Pezza,45518805,BAL,CIN,TE,200,0.00,0.0,,,2026-12-31T20:15:00-05:00,,sheet:TE,showdown,45518858,300,0.0
+nfl,DK,nfl-2026-12-31-dk-showdown-bal-cin,NFL Week 17 TNF Showdown BAL @ CIN,William Wagner,45518801,CIN,BAL,TE,200,0.00,0.0,,,2026-12-31T20:15:00-05:00,,sheet:TE,showdown,45518854,300,0.0

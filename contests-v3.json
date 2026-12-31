@@ -1,0 +1,49 @@
+{
+  "version": 3,
+  "slates": [
+    {
+      "id": "nfl-2026-12-27-main",
+      "sport": "nfl",
+      "name": "NFL Week 16 Main · Dec 27",
+      "main": true,
+      "lock": "2026-12-27T13:00:00-05:00",
+      "format": "csv",
+      "files": {
+        "draftkings": "nfl/2026-12-27_dk_main.csv",
+        "fanduel": "nfl/2026-12-27_fd_main.csv"
+      }
+    },
+    {
+      "id": "nhl-2026-12-31-main",
+      "sport": "nhl",
+      "name": "NHL Main · Dec 31",
+      "main": true,
+      "lock": "2026-12-31T18:00:00-05:00",
+      "format": "csv",
+      "files": {
+        "fanduel": "nhl/2026-12-31_fd_main.csv"
+      }
+    },
+    {
+      "id": "nfl-2026-12-31-sd-bal-cin",
+      "sport": "nfl",
+      "name": "BAL @ CIN · TNF",
+      "slate_type": "showdown",
+      "lock": "2026-12-31T20:15:00-05:00",
+      "format": "csv",
+      "files": {
+        "draftkings": "nfl/2026-12-31_dk_sd_bal-cin.csv"
+      },
+      "upload_header": {
+        "draftkings": [
+          "CPT",
+          "FLEX",
+          "FLEX",
+          "FLEX",
+          "FLEX",
+          "FLEX"
+        ]
+      }
+    }
+  ]
+}
