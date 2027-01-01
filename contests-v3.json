@@ -26,6 +26,17 @@
       }
     },
     {
+      "id": "nhl-2027-01-02-main",
+      "sport": "nhl",
+      "name": "NHL Main · Jan 2",
+      "main": true,
+      "lock": "2027-01-02T19:00:00-05:00",
+      "format": "csv",
+      "files": {
+        "draftkings": "nhl/2027-01-02_dk_main.csv"
+      }
+    },
+    {
       "id": "nfl-2026-12-31-sd-bal-cin",
       "sport": "nfl",
       "name": "BAL @ CIN · TNF",
