@@ -13,14 +13,15 @@
       }
     },
     {
-      "id": "nhl-2026-12-31-main",
+      "id": "nhl-2027-01-01-main",
       "sport": "nhl",
-      "name": "NHL Main · Dec 31",
+      "name": "NHL Main · Jan 1",
       "main": true,
-      "lock": "2026-12-31T18:00:00-05:00",
+      "lock": "2027-01-01T14:00:00-05:00",
       "format": "csv",
       "files": {
-        "fanduel": "nhl/2026-12-31_fd_main.csv"
+        "draftkings": "nhl/2027-01-01_dk_main.csv",
+        "fanduel": "nhl/2027-01-01_fd_main.csv"
       }
     }
   ]
