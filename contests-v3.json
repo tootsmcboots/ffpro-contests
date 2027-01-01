@@ -9,7 +9,8 @@
       "lock": "2027-01-03T13:00:00-05:00",
       "format": "csv",
       "files": {
-        "draftkings": "nfl/2027-01-03_dk_main.csv"
+        "draftkings": "nfl/2027-01-03_dk_main.csv",
+        "fanduel": "nfl/2027-01-03_fd_main.csv"
       }
     },
     {
