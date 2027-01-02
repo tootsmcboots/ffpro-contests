@@ -33,7 +33,8 @@
       "lock": "2027-01-02T19:00:00-05:00",
       "format": "csv",
       "files": {
-        "draftkings": "nhl/2027-01-02_dk_main.csv"
+        "draftkings": "nhl/2027-01-02_dk_main.csv",
+        "fanduel": "nhl/2027-01-02_fd_main.csv"
       }
     },
     {
