@@ -1,356 +1,344 @@
 sport,site,slate_id,slate_name,player_name,player_id,team,opponent,position,salary,projection,ownership,ceiling,floor,game_time,status,basis
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jaxon Smith-Njigba,45515305,SEA,CAR,WR,9300,25.95,40.6,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jahmyr Gibbs,45515041,DET,CHI,RB,10000,23.82,17.3,,,2027-01-03T16:25:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Josh Allen,45514965,BUF,MIA,QB,7300,22.52,16.1,,,2027-01-03T13:00:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Caleb Williams,45514967,CHI,DET,QB,6800,22.87,15.8,,,2027-01-03T16:25:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brock Bowers,45515727,LV,ARI,TE,7000,22.59,32.8,,,2027-01-03T16:05:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dak Prescott,45514968,DAL,NYG,QB,6700,21.29,10.9,,,2027-01-03T13:00:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,George Pickens,45515309,DAL,NYG,WR,8100,21.18,42.5,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brock Purdy,45514966,SF,PHI,QB,7000,20.63,9.7,,,2027-01-03T16:25:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Fernando Mendoza,45514975,LV,ARI,QB,5500,21.12,10.5,,,2027-01-03T16:05:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ashton Jeanty,45515057,LV,ARI,RB,6900,21.05,28.9,,,2027-01-03T16:05:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Justin Jefferson,45515313,MIN,NYJ,WR,7800,19.71,26.9,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kaelon Black,45515101,SF,PHI,RB,5000,20.16,54.1,,,2027-01-03T16:25:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,CeeDee Lamb,45515307,DAL,NYG,WR,8300,19.50,31.9,,,2027-01-03T13:00:00-05:00,Q,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jameis Winston,45514992,NYG,DAL,QB,4300,19.49,8.4,,,2027-01-03T13:00:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,D'Andre Swift,45515055,CHI,DET,RB,7000,19.39,22.6,,,2027-01-03T16:25:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Spencer Rattler,45514981,NO,ATL,QB,5100,19.12,5.5,,,2027-01-03T13:00:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Bijan Robinson,45515049,ATL,NO,RB,7600,19.10,11.4,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Amon-Ra St. Brown,45515311,DET,CHI,WR,7900,18.98,24.5,,,2027-01-03T16:25:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,James Cook III,45515047,BUF,MIA,RB,7900,18.60,17.2,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Malik Nabers,45515321,NYG,DAL,WR,6800,18.53,34.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Shedeur Sanders,45514982,CLE,IND,QB,5000,17.93,4.0,,,2027-01-03T13:00:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tony Pollard,45515051,TEN,PIT,RB,7500,17.90,7.6,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Chuba Hubbard,45515043,CAR,SEA,RB,8300,17.93,7.7,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Blake Corum,45515053,LAR,TB,RB,7400,17.65,9.6,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jared Goff,45514969,DET,CHI,QB,6300,17.11,2.6,,,2027-01-03T16:25:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Bryce Young,45514970,CAR,SEA,QB,6200,16.83,2.2,,,2027-01-03T13:00:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Chris Olave,45515317,NO,ATL,WR,7200,16.81,20.9,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Anthony Richardson Sr.,45514977,IND,CLE,QB,5300,16.00,1.5,,,2027-01-03T13:00:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tetairoa McMillan,45515315,CAR,SEA,WR,7400,16.31,16.3,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Sam Darnold,45514973,SEA,CAR,QB,5700,16.28,2.7,,,2027-01-03T13:00:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Zach Charbonnet,45515065,SEA,CAR,RB,6100,16.67,13.7,,,2027-01-03T13:00:00-05:00,Q,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Trey McBride,45515729,ARI,LV,TE,6200,16.55,15.3,,,2027-01-03T16:05:00-05:00,Q,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Drake London,45515333,ATL,NO,WR,6200,16.15,21.2,,,2027-01-03T13:00:00-05:00,Q,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Isaiah Likely,45515733,NYG,DAL,TE,5800,15.61,18.4,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cam Ward,45514972,TEN,PIT,QB,5800,15.20,1.2,,,2027-01-03T13:00:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kirk Cousins,45514971,MIN,NYJ,QB,5900,14.99,1.5,,,2027-01-03T13:00:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Daniel Jones,45514986,ATL,NO,QB,4600,15.35,1.9,,,2027-01-03T13:00:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Sean Tucker,45515061,TB,LAR,RB,6400,14.50,5.2,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Carnell Tate,45515319,TEN,PIT,WR,6900,14.47,8.5,,,2027-01-03T13:00:00-05:00,Q,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jonathan Taylor,45515059,IND,CLE,RB,6600,14.47,4.6,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Matthew Stafford,45514976,LAR,TB,QB,5400,14.28,1.4,,,2027-01-03T13:00:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Javonte Williams,45515063,DAL,NYG,RB,6300,14.94,11.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jameson Williams,45515323,DET,CHI,WR,6700,14.61,11.8,,,2027-01-03T16:25:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,George Kittle,45515731,SF,PHI,TE,6000,14.18,15.1,,,2027-01-03T16:25:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Drew Allar,45514987,PIT,TEN,QB,4500,14.05,1.3,,,2027-01-03T13:00:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Baker Mayfield,45514980,TB,LAR,QB,5200,13.88,0.9,,,2027-01-03T13:00:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Carson Beck,45514983,ARI,LV,QB,4900,14.41,1.3,,,2027-01-03T16:05:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Khalil Shakir,45515339,BUF,MIA,WR,5900,13.38,11.5,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jaylen Warren,45515073,PIT,TEN,RB,5700,13.30,4.2,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Geno Smith,45514979,NYJ,MIN,QB,5200,12.84,0.5,,,2027-01-03T13:00:00-05:00,Q,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Rome Odunze,45515335,CHI,DET,WR,6100,13.05,8.4,,,2027-01-03T16:25:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Luther Burden III,45515337,CHI,DET,WR,6000,13.03,8.5,,,2027-01-03T16:25:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jeremiyah Love,45515089,ARI,LV,RB,5300,13.11,4.4,,,2027-01-03T16:05:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Harold Fannin Jr.,45515735,CLE,IND,TE,5400,12.41,6.2,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Garrett Wilson,45515327,NYJ,MIN,WR,6500,12.26,3.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,DJ Moore,45515329,BUF,MIA,WR,6400,12.24,5.8,,,2027-01-03T13:00:00-05:00,Q,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Harrison Wallace III,45515363,ARI,LV,WR,4900,12.73,7.1,,,2027-01-03T16:05:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Colston Loveland,45515739,CHI,DET,TE,4800,12.33,9.5,,,2027-01-03T16:25:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Konata Mumpfield,45515365,LAR,TB,WR,4800,11.91,5.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,T.J. Hockenson,45515743,MIN,NYJ,TE,4600,11.72,5.1,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,DeVonta Smith,45515331,PHI,SF,WR,6300,11.68,1.8,,,2027-01-03T16:25:00-05:00,Q,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tyler Warren,45515745,IND,CLE,TE,4400,11.38,3.7,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Caleb Douglas,45515361,MIA,BUF,WR,4900,11.25,2.3,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,DK Metcalf,45515345,PIT,TEN,WR,5400,11.18,2.6,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dylan Sampson,45515091,CLE,IND,RB,5200,11.45,2.1,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cam Skattebo,45515071,NYG,DAL,RB,5700,11.15,1.8,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ollie Gordon II,45515081,MIA,BUF,RB,5500,10.79,0.7,,,2027-01-03T13:00:00-05:00,Q,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jalen Coker,45515347,CAR,SEA,WR,5400,11.00,2.4,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kyle McCord,45515017,MIA,BUF,QB,4000,10.73,0.1,,,2027-01-03T13:00:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Aaron Jones Sr.,45515077,MIN,NYJ,RB,5600,10.82,1.1,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jordan Addison,45515349,MIN,NYJ,WR,5300,10.37,1.8,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Breece Hall,45515093,NYJ,MIN,RB,5200,10.19,0.7,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jordyn Tyson,45515367,NO,ATL,WR,4700,10.41,2.4,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kyren Williams,45515085,LAR,TB,RB,5400,10.18,0.8,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Travis Etienne Jr.,45515097,NO,ATL,RB,5100,10.42,1.2,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Quinshon Judkins,45515083,CLE,IND,RB,5400,10.11,0.9,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,KC Concepcion Jr.,45515357,CLE,IND,WR,5100,9.80,1.4,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tyrone Tracy Jr.,45515117,NYG,DAL,RB,4700,9.95,1.1,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Denzel Boston,45515369,CLE,IND,WR,4600,9.67,1.5,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Braelon Allen,45515069,NYJ,MIN,RB,5800,9.57,0.4,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Bills,45515994,BUF,MIA,DST,3700,10.73,10.2,,,2027-01-03T13:00:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Sam LaPorta,45515737,DET,CHI,TE,5000,9.67,1.3,,,2027-01-03T16:25:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tanner McKee,45514993,PHI,SF,QB,4200,9.34,0.0,,,2027-01-03T16:25:00-05:00,,sheet:QB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dalton Kincaid,45515741,BUF,MIA,TE,4700,9.29,1.6,,,2027-01-03T13:00:00-05:00,Q,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Emeka Egbuka,45515355,TB,LAR,WR,5200,9.25,0.8,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,49ers,45515993,SF,PHI,DST,3800,10.32,11.5,,,2027-01-03T16:25:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Audric Estime,45515123,NO,ATL,RB,4600,9.11,0.6,,,2027-01-03T13:00:00-05:00,Q,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brevyn Spann-Ford,45515757,DAL,NYG,TE,3800,8.90,1.6,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Germie Bernard,45515391,PIT,TEN,WR,4100,8.56,0.8,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kyle Pitts Sr.,45515747,ATL,NO,TE,4300,8.80,0.8,,,2027-01-03T13:00:00-05:00,Q,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Colby Parkinson,45515753,LAR,TB,TE,4000,8.48,0.8,,,2027-01-03T13:00:00-05:00,Q,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tyler Allgeier,45515111,ARI,LV,RB,4800,8.86,0.4,,,2027-01-03T16:05:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Mike Evans,45515341,SF,PHI,WR,5800,8.46,0.7,,,2027-01-03T16:25:00-05:00,Q,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Deebo Samuel Sr.,45515343,SF,PHI,WR,5500,8.45,0.7,,,2027-01-03T16:25:00-05:00,Q,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jordan Mason,45515095,MIN,NYJ,RB,5100,8.29,0.2,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ted Hurst III,45515387,TB,LAR,WR,4200,7.98,0.4,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Vikings,45515995,MIN,NYJ,DST,3500,9.18,6.3,,,2027-01-03T13:00:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Browns,45515996,CLE,IND,DST,3400,9.16,6.3,,,2027-01-03T13:00:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Juwan Johnson,45515759,NO,ATL,TE,3700,8.17,0.7,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,AJ Barner,45515751,SEA,CAR,TE,4100,7.91,0.6,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Makai Lemon,45515373,PHI,SF,WR,4500,7.68,0.2,,,2027-01-03T16:25:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Reggie Virgil,45515385,ARI,LV,WR,4200,8.03,0.5,,,2027-01-03T16:05:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Pat Freiermuth,45515763,PIT,TEN,TE,3500,7.66,0.5,,,2027-01-03T13:00:00-05:00,Q,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Rico Dowdle,45515119,PIT,TEN,RB,4700,7.77,0.2,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tre Tucker,45515381,LV,ARI,WR,4300,7.76,0.5,,,2027-01-03T16:05:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kalif Raymond,45515421,CHI,DET,WR,3500,7.54,0.6,,,2027-01-03T16:25:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jahan Dotson,45515377,ATL,NO,WR,4400,7.49,0.3,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Emanuel Wilson,45515067,SEA,CAR,RB,5900,7.43,0.1,,,2027-01-03T13:00:00-05:00,Q,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Chris Bell,45515397,MIA,BUF,WR,3900,7.11,0.2,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ryan Flournoy,45515371,DAL,NYG,WR,4600,7.27,0.4,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dallas Goedert,45515755,PHI,SF,TE,3900,6.94,0.1,,,2027-01-03T16:25:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Raiders,45515999,LV,ARI,DST,3100,8.15,4.7,,,2027-01-03T16:05:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Anthony Gould,45515415,IND,CLE,WR,3600,6.83,0.2,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tyler Higbee,45515767,LAR,TB,TE,3300,6.83,0.3,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Greg Dulcich,45515773,MIA,BUF,TE,3100,6.82,0.2,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jets,45516008,NYJ,MIN,DST,2500,8.03,6.1,,,2027-01-03T13:00:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Zachariah Branch,45515409,ATL,NO,WR,3700,6.93,0.3,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Steelers,45516002,PIT,TEN,DST,2800,7.89,7.4,,,2027-01-03T13:00:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Malachi Fields,45515383,NYG,DAL,WR,4300,6.71,0.2,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Rams,45515997,LAR,TB,DST,3300,7.75,4.9,,,2027-01-03T13:00:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Keon Coleman,45515441,BUF,MIA,WR,3200,6.47,0.3,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Seahawks,45515998,SEA,CAR,DST,3200,7.71,3.9,,,2027-01-03T13:00:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cade Otton,45515761,TB,LAR,TE,3600,6.43,0.1,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Keenan Allen,45515351,SF,PHI,WR,5300,6.39,0.2,,,2027-01-03T16:25:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Saints,45516000,NO,ATL,DST,3000,7.57,4.4,,,2027-01-03T13:00:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Xavier Restrepo,45515379,TEN,PIT,WR,4400,6.27,0.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Titans,45516005,TEN,PIT,DST,2600,7.42,5.9,,,2027-01-03T13:00:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Elic Ayomanor,45515353,TEN,PIT,WR,5200,6.16,0.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jordan James,45515277,SF,PHI,RB,4000,6.19,0.1,,,2027-01-03T16:25:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Devaughn Vele,45515399,NO,ATL,WR,3900,6.17,0.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Omar Cooper Jr.,45515359,NYJ,MIN,WR,5000,5.92,0.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Falcons,45516009,ATL,NO,DST,2400,7.14,4.5,,,2027-01-03T13:00:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Colts,45516011,IND,CLE,DST,2300,7.01,5.1,,,2027-01-03T13:00:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Bears,45516001,CHI,DET,DST,2900,6.98,3.6,,,2027-01-03T16:25:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Chris Godwin Jr.,45515401,TB,LAR,WR,3900,5.67,0.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Gunnar Helm,45515765,TEN,PIT,TE,3400,5.42,0.1,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Mike Washington Jr.,45515103,LV,ARI,RB,4900,5.60,0.0,,,2027-01-03T16:05:00-05:00,Q,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Buccaneers,45516006,TB,LAR,DST,2600,6.56,4.4,,,2027-01-03T13:00:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kenyon Sadiq,45515775,NYJ,MIN,TE,3100,5.31,0.1,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jack Bech,45515403,LV,ARI,WR,3800,5.45,0.1,,,2027-01-03T16:05:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cooper Kupp,45515407,SEA,CAR,WR,3800,5.28,0.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Demarcus Robinson,45515395,SF,PHI,WR,4000,5.12,0.1,,,2027-01-03T16:25:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Josh Williams,45515137,TB,LAR,RB,4400,5.09,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cowboys,45516003,DAL,NYG,DST,2700,6.33,2.5,,,2027-01-03T13:00:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Laquon Treadwell,45515423,IND,CLE,WR,3500,5.00,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Panthers,45516010,CAR,SEA,DST,2400,6.24,3.2,,,2027-01-03T13:00:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Rashid Shaheed,45515455,SEA,CAR,WR,3100,5.05,0.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tommy Tremble,45515749,CAR,SEA,TE,4200,5.00,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Lions,45516004,DET,CHI,DST,2700,6.09,1.5,,,2027-01-03T16:25:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Simi Fehoko,45515429,ARI,LV,WR,3400,5.04,0.1,,,2027-01-03T16:05:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Mason Taylor,45515781,NYJ,MIN,TE,2900,4.81,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Calvin Ridley,45515389,TEN,PIT,WR,4100,4.72,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ty Johnson,45515133,BUF,MIA,RB,4400,4.83,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brian Robinson Jr.,45515075,ATL,NO,RB,5600,4.78,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cardinals,45516012,ARI,LV,DST,2200,5.69,1.9,,,2027-01-03T16:05:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Frank Gore Jr.,45515167,BUF,MIA,RB,4000,4.52,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Adonai Mitchell,45515393,NYJ,MIN,WR,4000,4.40,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Salvon Ahmed,45515169,CHI,DET,RB,4000,4.53,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ian Thomas,45515787,LV,ARI,TE,2800,4.48,0.0,,,2027-01-03T16:05:00-05:00,Q,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kyle Juszczyk,45515281,SF,PHI,RB,4000,4.31,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,AJ Dillon,45515135,PHI,SF,RB,4400,4.18,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Giants,45516007,NYG,DAL,DST,2500,5.31,0.9,,,2027-01-03T13:00:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tyler Goodson,45515141,DAL,NYG,RB,4300,4.21,0.0,,,2027-01-03T13:00:00-05:00,Q,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ashton Dulin,45515435,IND,CLE,WR,3300,3.99,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kevin Coleman Jr.,45515427,MIA,BUF,WR,3400,3.98,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jerry Jeudy,45515449,CLE,IND,WR,3100,3.91,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Darnell Mooney,45515453,NYG,DAL,WR,3100,3.94,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tank Bigsby,45515087,PHI,SF,RB,5300,3.71,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Roschon Johnson,45515127,CHI,DET,RB,4500,3.89,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jalen Nailor,45515425,LV,ARI,WR,3500,3.76,0.0,,,2027-01-03T16:05:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Seth McGowan,45515121,IND,CLE,RB,4600,3.59,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tez Johnson,45515703,TB,LAR,WR,3000,3.54,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kaden Davis,45515487,CHI,DET,WR,3000,3.63,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jalen McMillan,45515413,TB,LAR,WR,3700,3.40,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Darren Waller,45515771,CAR,SEA,TE,3200,3.40,0.0,,,2027-01-03T13:00:00-05:00,Q,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Sam Roush,45515785,CHI,DET,TE,2800,3.41,0.0,,,2027-01-03T16:25:00-05:00,Q,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,KaVontae Turpin,45515433,DAL,NYG,WR,3300,3.36,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Eagles,45516014,PHI,SF,DST,2000,4.51,0.5,,,2027-01-03T16:25:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Michael Carter,45515201,TEN,PIT,RB,4000,3.20,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dawson Knox,45515769,BUF,MIA,TE,3200,3.18,0.0,,,2027-01-03T13:00:00-05:00,Q,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jonathon Brooks,45515113,CAR,SEA,RB,4800,3.12,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Darnell Washington,45515779,PIT,TEN,TE,3000,3.01,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Isiah Pacheco,45515099,DET,CHI,RB,5000,3.06,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dolphins,45516013,MIA,BUF,DST,2100,4.21,0.3,,,2027-01-03T13:00:00-05:00,,sheet:DST
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jordan Watkins,45515419,SF,PHI,WR,3600,2.96,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tutu Atwell,45515559,LAR,TB,WR,3000,2.89,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kendre Miller,45515183,DAL,NYG,RB,4000,3.01,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Sione Vaki,45515129,DET,CHI,RB,4500,2.94,0.0,,,2027-01-03T16:25:00-05:00,Q,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Xavier Smith,45515437,LAR,TB,WR,3300,2.84,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Mitchell Evans,45515791,CAR,SEA,TE,2700,2.90,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,CJ Daniels,45515561,LAR,TB,WR,3000,2.84,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jaxon Smith-Njigba,45515305,SEA,CAR,WR,9300,26.31,41.2,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ashton Jeanty,45515057,LV,ARI,RB,6900,25.49,59.4,,,2027-01-03T16:05:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Josh Allen,45514965,BUF,MIA,QB,7300,22.89,18.5,,,2027-01-03T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jahmyr Gibbs,45515041,DET,CHI,RB,10000,22.67,12.8,,,2027-01-03T16:25:00-05:00,Q,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Caleb Williams,45514967,CHI,DET,QB,6800,22.35,14.6,,,2027-01-03T16:25:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,George Pickens,45515309,DAL,NYG,WR,8100,22.13,45.9,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brock Bowers,45515727,LV,ARI,TE,7000,21.67,26.8,,,2027-01-03T16:05:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dak Prescott,45514968,DAL,NYG,QB,6700,21.26,11.4,,,2027-01-03T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Fernando Mendoza,45514975,LV,ARI,QB,5500,20.47,9.4,,,2027-01-03T16:05:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Justin Jefferson,45515313,MIN,NYJ,WR,7800,19.37,25.3,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brock Purdy,45514966,SF,PHI,QB,7000,19.28,7.5,,,2027-01-03T16:25:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Bijan Robinson,45515049,ATL,NO,RB,7600,19.78,11.7,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,D'Andre Swift,45515055,CHI,DET,RB,7000,19.86,22.8,,,2027-01-03T16:25:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jameis Winston,45514992,NYG,DAL,QB,4300,19.30,8.4,,,2027-01-03T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Spencer Rattler,45514981,NO,ATL,QB,5100,19.23,6.0,,,2027-01-03T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Amon-Ra St. Brown,45515311,DET,CHI,WR,7900,18.91,24.2,,,2027-01-03T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Malik Nabers,45515321,NYG,DAL,WR,6800,18.67,34.6,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kaelon Black,45515101,SF,PHI,RB,5000,18.39,42.1,,,2027-01-03T16:25:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Shedeur Sanders,45514982,CLE,IND,QB,5000,17.78,4.1,,,2027-01-03T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Chuba Hubbard,45515043,CAR,SEA,RB,8300,18.11,7.2,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,James Cook III,45515047,BUF,MIA,RB,7900,18.12,14.4,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Blake Corum,45515053,LAR,TB,RB,7400,17.72,8.8,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tony Pollard,45515051,TEN,PIT,RB,7500,17.11,5.8,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Anthony Richardson Sr.,45514977,IND,CLE,QB,5300,16.33,1.8,,,2027-01-03T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jared Goff,45514969,DET,CHI,QB,6300,16.73,2.6,,,2027-01-03T16:25:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Drake London,45515333,ATL,NO,WR,6200,16.80,23.6,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Zach Charbonnet,45515065,SEA,CAR,RB,6100,16.90,13.1,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Chris Olave,45515317,NO,ATL,WR,7200,16.72,20.6,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tetairoa McMillan,45515315,CAR,SEA,WR,7400,16.37,16.5,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Sam Darnold,45514973,SEA,CAR,QB,5700,16.34,2.9,,,2027-01-03T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Bryce Young,45514970,CAR,SEA,QB,6200,16.27,2.1,,,2027-01-03T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Khalil Shakir,45515339,BUF,MIA,WR,5900,15.83,33.5,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Trey McBride,45515729,ARI,LV,TE,6200,16.47,12.6,,,2027-01-03T16:05:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Isaiah Likely,45515733,NYG,DAL,TE,5800,15.79,16.2,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Javonte Williams,45515063,DAL,NYG,RB,6300,16.13,13.1,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cam Ward,45514972,TEN,PIT,QB,5800,15.24,1.3,,,2027-01-03T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,George Kittle,45515731,SF,PHI,TE,6000,15.20,16.2,,,2027-01-03T16:25:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Daniel Jones,45514986,ATL,NO,QB,4600,15.26,2.0,,,2027-01-03T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kirk Cousins,45514971,MIN,NYJ,QB,5900,14.70,1.5,,,2027-01-03T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Matthew Stafford,45514976,LAR,TB,QB,5400,14.30,1.5,,,2027-01-03T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jonathan Taylor,45515059,IND,CLE,RB,6600,14.11,2.8,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Carson Beck,45514983,ARI,LV,QB,4900,14.66,1.6,,,2027-01-03T16:05:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Baker Mayfield,45514980,TB,LAR,QB,5200,13.99,1.1,,,2027-01-03T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Sean Tucker,45515061,TB,LAR,RB,6400,13.87,2.8,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Drew Allar,45514987,PIT,TEN,QB,4500,13.85,1.3,,,2027-01-03T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jameson Williams,45515323,DET,CHI,WR,6700,14.15,9.1,,,2027-01-03T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jeremiyah Love,45515089,ARI,LV,RB,5300,13.56,3.9,,,2027-01-03T16:05:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Colston Loveland,45515739,CHI,DET,TE,4800,13.18,14.7,,,2027-01-03T16:25:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Keenan Allen,45515351,SF,PHI,WR,5300,12.78,9.1,,,2027-01-03T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ryan Flournoy,45515371,DAL,NYG,WR,4600,13.07,12.9,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Garrett Wilson,45515327,NYJ,MIN,WR,6500,12.59,3.4,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Harold Fannin Jr.,45515735,CLE,IND,TE,5400,12.48,6.6,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jaylen Warren,45515073,PIT,TEN,RB,5700,12.66,2.1,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Luther Burden III,45515337,CHI,DET,WR,6000,12.68,6.9,,,2027-01-03T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,T.J. Hockenson,45515743,MIN,NYJ,TE,4600,12.28,7.2,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Rome Odunze,45515335,CHI,DET,WR,6100,12.64,6.6,,,2027-01-03T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Harrison Wallace III,45515363,ARI,LV,WR,4900,12.64,6.4,,,2027-01-03T16:05:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Konata Mumpfield,45515365,LAR,TB,WR,4800,12.06,5.2,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ollie Gordon II,45515081,MIA,BUF,RB,5500,11.70,0.8,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Caleb Douglas,45515361,MIA,BUF,WR,4900,11.44,2.4,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tyler Warren,45515745,IND,CLE,TE,4400,11.08,3.1,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cam Skattebo,45515071,NYG,DAL,RB,5700,11.34,1.4,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Quinshon Judkins,45515083,CLE,IND,RB,5400,11.30,1.2,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Geno Smith,45514979,NYJ,MIN,QB,5200,11.01,0.2,,,2027-01-03T13:00:00-05:00,Q,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kyle McCord,45515017,MIA,BUF,QB,4000,10.91,0.2,,,2027-01-03T13:00:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dylan Sampson,45515091,CLE,IND,RB,5200,11.10,1.2,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Elic Ayomanor,45515353,TEN,PIT,WR,5200,10.82,1.9,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jalen Coker,45515347,CAR,SEA,WR,5400,11.01,2.3,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,DK Metcalf,45515345,PIT,TEN,WR,5400,10.74,2.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Xavier Restrepo,45515379,TEN,PIT,WR,4400,10.56,2.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,KC Concepcion Jr.,45515357,CLE,IND,WR,5100,10.46,2.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Aaron Jones Sr.,45515077,MIN,NYJ,RB,5600,10.71,0.7,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Travis Etienne Jr.,45515097,NO,ATL,RB,5100,10.85,1.1,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jordyn Tyson,45515367,NO,ATL,WR,4700,10.68,2.7,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jordan Addison,45515349,MIN,NYJ,WR,5300,10.31,1.6,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tommy Tremble,45515749,CAR,SEA,TE,4200,10.44,2.7,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kyren Williams,45515085,LAR,TB,RB,5400,10.23,0.6,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Braelon Allen,45515069,NYJ,MIN,RB,5800,9.82,0.3,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Demarcus Robinson,45515395,SF,PHI,WR,4000,9.79,2.6,,,2027-01-03T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Breece Hall,45515093,NYJ,MIN,RB,5200,9.70,0.3,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,49ers,45515993,SF,PHI,DST,3800,10.78,12.2,,,2027-01-03T16:25:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Emeka Egbuka,45515355,TB,LAR,WR,5200,9.42,0.8,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Sam LaPorta,45515737,DET,CHI,TE,5000,9.62,1.3,,,2027-01-03T16:25:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Bills,45515994,BUF,MIA,DST,3700,10.53,10.0,,,2027-01-03T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Denzel Boston,45515369,CLE,IND,WR,4600,9.21,1.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tyrone Tracy Jr.,45515117,NYG,DAL,RB,4700,9.38,0.5,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Makai Lemon,45515373,PHI,SF,WR,4500,8.95,0.5,,,2027-01-03T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dalton Kincaid,45515741,BUF,MIA,TE,4700,8.86,1.3,,,2027-01-03T13:00:00-05:00,Q,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Audric Estime,45515123,NO,ATL,RB,4600,9.08,0.4,,,2027-01-03T13:00:00-05:00,Q,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brevyn Spann-Ford,45515757,DAL,NYG,TE,3800,8.83,1.5,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Keon Coleman,45515441,BUF,MIA,WR,3200,8.53,1.6,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kyle Pitts Sr.,45515747,ATL,NO,TE,4300,8.66,0.8,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Colby Parkinson,45515753,LAR,TB,TE,4000,8.36,0.7,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Calvin Ridley,45515389,TEN,PIT,WR,4100,8.34,0.5,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Gunnar Helm,45515765,TEN,PIT,TE,3400,8.23,0.7,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tanner McKee,45514993,PHI,SF,QB,4200,8.15,0.0,,,2027-01-03T16:25:00-05:00,,sheet:QB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Germie Bernard,45515391,PIT,TEN,WR,4100,8.03,0.5,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ted Hurst III,45515387,TB,LAR,WR,4200,7.97,0.4,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Reggie Virgil,45515385,ARI,LV,WR,4200,8.27,0.6,,,2027-01-03T16:05:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tyler Allgeier,45515111,ARI,LV,RB,4800,8.21,0.2,,,2027-01-03T16:05:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Rico Dowdle,45515119,PIT,TEN,RB,4700,8.03,0.2,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,AJ Barner,45515751,SEA,CAR,TE,4100,7.98,0.6,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jordan Mason,45515095,MIN,NYJ,RB,5100,7.92,0.1,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dallas Goedert,45515755,PHI,SF,TE,3900,7.72,0.3,,,2027-01-03T16:25:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tre Tucker,45515381,LV,ARI,WR,4300,8.06,0.6,,,2027-01-03T16:05:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Browns,45515996,CLE,IND,DST,3400,8.95,6.1,,,2027-01-03T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Vikings,45515995,MIN,NYJ,DST,3500,8.87,6.0,,,2027-01-03T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Chris Bell,45515397,MIA,BUF,WR,3900,7.36,0.2,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jets,45516008,NYJ,MIN,DST,2500,8.29,6.3,,,2027-01-03T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Pat Freiermuth,45515763,PIT,TEN,TE,3500,7.04,0.3,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tyler Higbee,45515767,LAR,TB,TE,3300,6.94,0.3,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Juwan Johnson,45515759,NO,ATL,TE,3700,7.17,0.3,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Greg Dulcich,45515773,MIA,BUF,TE,3100,6.91,0.2,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Anthony Gould,45515415,IND,CLE,WR,3600,6.88,0.2,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kalif Raymond,45515421,CHI,DET,WR,3500,7.08,0.4,,,2027-01-03T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Raiders,45515999,LV,ARI,DST,3100,7.98,4.5,,,2027-01-03T16:05:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tank Bigsby,45515087,PHI,SF,RB,5300,6.72,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Seahawks,45515998,SEA,CAR,DST,3200,7.90,3.9,,,2027-01-03T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Steelers,45516002,PIT,TEN,DST,2800,7.88,7.3,,,2027-01-03T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Rams,45515997,LAR,TB,DST,3300,7.63,4.8,,,2027-01-03T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Malachi Fields,45515383,NYG,DAL,WR,4300,6.53,0.2,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cade Otton,45515761,TB,LAR,TE,3600,6.35,0.1,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Saints,45516000,NO,ATL,DST,3000,7.58,4.3,,,2027-01-03T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Darius Cooper,45515417,PHI,SF,WR,3600,6.30,0.1,,,2027-01-03T16:25:00-05:00,Q,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Emanuel Wilson,45515067,SEA,CAR,RB,5900,6.54,0.1,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,KaVontae Turpin,45515433,DAL,NYG,WR,3300,6.40,0.3,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Titans,45516005,TEN,PIT,DST,2600,7.30,5.7,,,2027-01-03T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Bears,45516001,CHI,DET,DST,2900,7.22,3.7,,,2027-01-03T16:25:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Omar Cooper Jr.,45515359,NYJ,MIN,WR,5000,5.97,0.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Devaughn Vele,45515399,NO,ATL,WR,3900,6.16,0.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Falcons,45516009,ATL,NO,DST,2400,7.18,4.5,,,2027-01-03T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jordan James,45515277,SF,PHI,RB,4000,6.03,0.1,,,2027-01-03T16:25:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jahan Dotson,45515377,ATL,NO,WR,4400,6.08,0.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Colts,45516011,IND,CLE,DST,2300,6.91,4.9,,,2027-01-03T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brian Robinson Jr.,45515075,ATL,NO,RB,5600,5.82,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,AJ Dillon,45515135,PHI,SF,RB,4400,5.55,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kenyon Sadiq,45515775,NYJ,MIN,TE,3100,5.48,0.1,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Chris Godwin Jr.,45515401,TB,LAR,WR,3900,5.44,0.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Zachariah Branch,45515409,ATL,NO,WR,3700,5.52,0.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cowboys,45516003,DAL,NYG,DST,2700,6.54,2.7,,,2027-01-03T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Mason Taylor,45515781,NYJ,MIN,TE,2900,5.26,0.1,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Buccaneers,45516006,TB,LAR,DST,2600,6.49,4.3,,,2027-01-03T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cooper Kupp,45515407,SEA,CAR,WR,3800,5.31,0.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kyle Juszczyk,45515281,SF,PHI,RB,4000,5.21,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ty Johnson,45515133,BUF,MIA,RB,4400,5.20,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Rashid Shaheed,45515455,SEA,CAR,WR,3100,5.13,0.1,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Lions,45516004,DET,CHI,DST,2700,6.23,1.6,,,2027-01-03T16:25:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Panthers,45516010,CAR,SEA,DST,2400,6.21,3.0,,,2027-01-03T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Adonai Mitchell,45515393,NYJ,MIN,WR,4000,4.94,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Frank Gore Jr.,45515167,BUF,MIA,RB,4000,4.99,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Josh Williams,45515137,TB,LAR,RB,4400,4.80,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Laquon Treadwell,45515423,IND,CLE,WR,3500,4.67,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tyler Goodson,45515141,DAL,NYG,RB,4300,4.83,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cardinals,45516012,ARI,LV,DST,2200,5.82,2.1,,,2027-01-03T16:05:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Salvon Ahmed,45515169,CHI,DET,RB,4000,4.74,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jack Bech,45515403,LV,ARI,WR,3800,4.69,0.0,,,2027-01-03T16:05:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jordan Watkins,45515419,SF,PHI,WR,3600,4.23,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Giants,45516007,NYG,DAL,DST,2500,5.40,0.9,,,2027-01-03T13:00:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kevin Coleman Jr.,45515427,MIA,BUF,WR,3400,4.09,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ashton Dulin,45515435,IND,CLE,WR,3300,4.07,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Michael Carter,45515201,TEN,PIT,RB,4000,4.04,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jerry Jeudy,45515449,CLE,IND,WR,3100,3.96,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Eagles,45516014,PHI,SF,DST,2000,5.08,0.9,,,2027-01-03T16:25:00-05:00,,sheet:DST
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jalen Nailor,45515425,LV,ARI,WR,3500,3.98,0.0,,,2027-01-03T16:05:00-05:00,Q,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Darnell Washington,45515779,PIT,TEN,TE,3000,3.77,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brandin Cooks,45515677,SF,PHI,WR,3000,3.75,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Joe Mixon,45515105,SEA,CAR,RB,4900,3.88,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,KhaDarel Hodge,45515687,SF,PHI,WR,3000,3.66,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jonathon Brooks,45515113,CAR,SEA,RB,4800,3.73,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Seth McGowan,45515121,IND,CLE,RB,4600,3.62,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tez Johnson,45515703,TB,LAR,WR,3000,3.61,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Roschon Johnson,45515127,CHI,DET,RB,4500,3.77,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Simi Fehoko,45515429,ARI,LV,WR,3400,3.75,0.0,,,2027-01-03T16:05:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kaden Davis,45515487,CHI,DET,WR,3000,3.57,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jalen McMillan,45515413,TB,LAR,WR,3700,3.36,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jordan Hudson,45515507,DAL,NYG,WR,3000,3.43,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kendre Miller,45515183,DAL,NYG,RB,4000,3.51,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Mitchell Evans,45515791,CAR,SEA,TE,2700,3.37,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Darnell Mooney,45515453,NYG,DAL,WR,3100,3.31,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Israel Abanikanda,45515187,DAL,NYG,RB,4000,3.29,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Elijah Moore,45515637,PHI,SF,WR,3000,3.05,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Trent Sherfield Sr.,45515475,BUF,MIA,WR,3000,3.04,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tutu Atwell,45515559,LAR,TB,WR,3000,3.02,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Isiah Pacheco,45515099,DET,CHI,RB,5000,3.10,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tyrell Shavers,45515467,BUF,MIA,WR,3000,2.96,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Sione Vaki,45515129,DET,CHI,RB,4500,2.99,0.0,,,2027-01-03T16:25:00-05:00,Q,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Noah Fant,45515789,NO,ATL,TE,2700,3.00,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Alvin Kamara,45515125,NO,ATL,RB,4600,3.00,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Skyler Bell,45515469,BUF,MIA,WR,3000,2.85,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dolphins,45516013,MIA,BUF,DST,2100,4.08,0.3,,,2027-01-03T13:00:00-05:00,,sheet:DST
 nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Isaac TeSlaa,45515411,DET,CHI,WR,3700,2.91,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Joe Mixon,45515105,SEA,CAR,RB,4900,2.96,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ray Davis,45515163,BUF,MIA,RB,4000,2.75,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Myles Price,45515439,MIN,NYJ,WR,3300,2.66,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Noah Fant,45515789,NO,ATL,TE,2700,2.75,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Max Klare,45515875,LAR,TB,TE,2500,2.65,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Alvin Kamara,45515125,NO,ATL,RB,4600,2.72,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Will Shipley,45515109,PHI,SF,RB,4800,2.59,0.0,,,2027-01-03T16:25:00-05:00,Q,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Trent Sherfield Sr.,45515475,BUF,MIA,WR,3000,2.57,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Israel Abanikanda,45515187,DAL,NYG,RB,4000,2.67,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,James Mitchell,45515829,DAL,NYG,TE,2500,2.90,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jackson Hawes,45515805,BUF,MIA,TE,2500,2.79,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Xavier Smith,45515437,LAR,TB,WR,3300,2.74,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jam Miller,45515159,ATL,NO,RB,4000,2.83,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kaytron Allen,45515131,MIA,BUF,RB,4500,2.72,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ray Davis,45515163,BUF,MIA,RB,4000,2.79,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Daniel Bellinger,45515847,TEN,PIT,TE,2500,2.62,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jaylen Wright,45515147,MIA,BUF,RB,4200,2.60,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Phil Mafah,45515239,NYG,DAL,RB,4000,2.61,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Deven Thompkins,45515557,LV,ARI,WR,3000,2.66,0.0,,,2027-01-03T16:05:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Myles Price,45515439,MIN,NYJ,WR,3300,2.53,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Max Klare,45515875,LAR,TB,TE,2500,2.50,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE
 nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tylan Wallace,45515491,CLE,IND,WR,3000,2.49,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Craig Reynolds,45515293,TB,LAR,RB,4000,2.47,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Craig Reynolds,45515293,TB,LAR,RB,4000,2.48,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jacob Cowing,45515679,SF,PHI,WR,3000,2.48,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR
 nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Davon Booth,45515203,IND,CLE,RB,4000,2.46,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jordan Hudson,45515507,DAL,NYG,WR,3000,2.51,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Skyler Bell,45515469,BUF,MIA,WR,3000,2.39,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jaylen Wright,45515147,MIA,BUF,RB,4200,2.38,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,John Metchie III,45515447,CAR,SEA,WR,3200,2.40,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Phil Mafah,45515239,NYG,DAL,RB,4000,2.40,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Daniel Bellinger,45515847,TEN,PIT,TE,2500,2.34,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jalen Tolbert,45515573,MIA,BUF,WR,3000,2.32,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Roman Wilson,45515445,PIT,TEN,WR,3200,2.30,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,DJ Giddens,45515151,IND,CLE,RB,4100,2.26,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ronnie Rivers,45515213,LAR,TB,RB,4000,2.31,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kaytron Allen,45515131,MIA,BUF,RB,4500,2.23,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Michael Pittman Jr.,45515431,PIT,TEN,WR,3400,2.23,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Bam Knight,45515143,ARI,LV,RB,4300,2.32,0.0,,,2027-01-03T16:05:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,KhaDarel Hodge,45515687,SF,PHI,WR,3000,2.18,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Zavion Thomas,45515481,CHI,DET,WR,3000,2.20,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Eli Heidenreich,45515269,PIT,TEN,RB,4000,2.19,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Darius Cooper,45515417,PHI,SF,WR,3600,2.14,0.0,,,2027-01-03T16:25:00-05:00,Q,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Devin Singletary,45515149,NYG,DAL,RB,4200,2.17,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,David Sills V,45515713,TB,LAR,WR,3000,2.11,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brandin Cooks,45515677,SF,PHI,WR,3000,2.11,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jashaun Corbin,45515189,DAL,NYG,RB,4000,2.21,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Carter Runyon,45515871,LV,ARI,TE,2500,2.19,0.0,,,2027-01-03T16:05:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,James Mitchell,45515829,DAL,NYG,TE,2500,2.14,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Trevor Etienne,45515299,CAR,SEA,RB,4000,2.12,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kevin Austin Jr.,45515607,NO,ATL,WR,3000,2.12,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tai Felton,45515587,MIN,NYJ,WR,3000,2.01,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Chris Blair,45515457,ATL,NO,WR,3000,2.07,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Hayden Large,45515811,CHI,DET,TE,2500,2.05,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Quez Watkins,45515537,IND,CLE,WR,3000,1.96,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brennan Presley,45515563,LAR,TB,WR,3000,1.96,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tory Horton,45515691,SEA,CAR,WR,3000,2.00,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Khalil Herbert,45515145,ATL,NO,RB,4200,2.01,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Bauer Sharp,45515977,TB,LAR,TE,2500,1.92,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Montorie Foster Jr.,45515699,SEA,CAR,WR,3000,1.95,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tyrell Shavers,45515467,BUF,MIA,WR,3000,1.91,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Raheim Sanders,45515115,CLE,IND,RB,4700,1.95,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Andrew DePaola,45515905,MIN,NYJ,TE,2500,1.84,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Sterling Shepard,45515633,NYJ,MIN,WR,3000,1.83,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jackson Meeks,45515845,DET,CHI,TE,2500,1.86,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Carlos Washington Jr.,45515219,MIA,BUF,RB,4000,1.80,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jackson Hawes,45515805,BUF,MIA,TE,2500,1.79,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Elijah Higgins,45515941,ARI,LV,TE,2500,1.86,0.0,,,2027-01-03T16:05:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ja'seem Reed,45515725,CAR,SEA,WR,3000,1.81,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Carsen Ryan,45515823,CLE,IND,TE,2500,1.76,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jalin Hyatt,45515611,NYG,DAL,WR,3000,1.78,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Isaiah Bond,45515499,CLE,IND,WR,3000,1.72,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Malachi Corley,45515493,CLE,IND,WR,3000,1.71,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Zay Jones,45515659,ARI,LV,WR,3000,1.78,0.0,,,2027-01-03T16:05:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brandon Johnson,45515671,PIT,TEN,WR,3000,1.68,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jam Miller,45515159,ATL,NO,RB,4000,1.72,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brandon Smith,45515675,PIT,TEN,WR,3000,1.65,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kalel Mullings,45515199,TEN,PIT,RB,4000,1.62,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cedrick Wilson Jr.,45515519,DET,CHI,WR,3000,1.66,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Olamide Zaccheaus,45515459,ATL,NO,WR,3000,1.61,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Velus Jones Jr.,45515155,SEA,CAR,RB,4100,1.63,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Qadir Ismail,45515809,CHI,DET,TE,2500,1.60,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brock Wright,45515837,DET,CHI,TE,2500,1.57,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Nick Westbrook-Ikhine,45515547,IND,CLE,WR,3000,1.51,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cody White,45515585,MIN,NYJ,WR,3000,1.51,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cedric Tillman,45515599,NO,ATL,WR,3000,1.55,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Connor Heyward,45515207,LV,ARI,RB,4000,1.58,0.0,,,2027-01-03T16:05:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ja'Tavion Sanders,45515985,CAR,SEA,TE,2500,1.52,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Max Hurleman,45515663,PIT,TEN,WR,3000,1.48,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Eli Stowers,45515783,PHI,SF,TE,2900,1.48,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Alex Bachman,45515571,LAR,TB,WR,3000,1.47,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Theo Johnson,45515923,NYG,DAL,TE,2500,1.51,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Deven Thompkins,45515557,LV,ARI,WR,3000,1.53,0.0,,,2027-01-03T16:05:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Antwane Wells Jr.,45515461,ATL,NO,WR,3000,1.50,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ben Yurosek,45515897,MIN,NYJ,TE,2500,1.44,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jerome Ford,45515265,ARI,LV,RB,4000,1.49,0.0,,,2027-01-03T16:05:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jack Stoll,45515877,LAR,TB,TE,2500,1.40,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jamaal Pritchett,45515631,NYJ,MIN,WR,3000,1.39,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jahdae Walker,45515483,CHI,DET,WR,3000,1.42,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jalen Reagor,45515575,MIA,BUF,WR,3000,1.37,0.0,,,2027-01-03T13:00:00-05:00,Q,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tyler Conklin,45515839,DET,CHI,TE,2500,1.41,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Blake Whiteheart,45515821,CLE,IND,TE,2500,1.37,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Charlie Woerner,45515797,ATL,NO,TE,2500,1.42,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Treyton Welch,45515917,NO,ATL,TE,2500,1.41,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Thomas Fidone II,45515925,NYG,DAL,TE,2500,1.39,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Keleki Latu,45515807,BUF,MIA,TE,2500,1.35,0.0,,,2027-01-03T13:00:00-05:00,Q,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Barion Brown,45515597,NO,ATL,WR,3000,1.38,0.0,,,2027-01-03T13:00:00-05:00,Q,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Elijah Moore,45515637,PHI,SF,WR,3000,1.32,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Austin Hooper,45515799,ATL,NO,TE,2500,1.36,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jeremy Ruckert,45515929,NYJ,MIN,TE,2500,1.30,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Bryce Lance,45515601,NO,ATL,WR,3000,1.35,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Robert Tonyan,45515953,PIT,TEN,TE,2500,1.29,0.0,,,2027-01-03T13:00:00-05:00,Q,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jeshaun Jones,45515589,MIN,NYJ,WR,3000,1.28,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Xavier Gipson,45515613,NYG,DAL,WR,3000,1.31,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tim Patrick,45515627,NYJ,MIN,WR,3000,1.27,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Zach Wood,45515915,NO,ATL,TE,2500,1.31,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Eric Saubert,45515967,SEA,CAR,TE,2500,1.30,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Zamir White,45515231,NO,ATL,RB,4000,1.33,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Max Bredeson,45515227,MIN,NYJ,RB,4000,1.29,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Nick Kallerup,45515969,SEA,CAR,TE,2500,1.28,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dominic Lovett,45515517,DET,CHI,WR,3000,1.28,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Zach Ertz,45515795,PHI,SF,TE,2600,1.24,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Malik Benson,45515551,LV,ARI,WR,3000,1.29,0.0,,,2027-01-03T16:05:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,DJ Herman,45515223,MIA,BUF,RB,4000,1.20,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dalen Cambre,45515621,NYG,DAL,WR,3000,1.22,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Payne Durham,45515975,TB,LAR,TE,2500,1.19,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Will Kacmarek,45515885,MIA,BUF,TE,2500,1.17,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Phillip Dorsett II,45515649,ARI,LV,WR,3000,1.18,0.0,,,2027-01-03T16:05:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Luke Farrell,45515957,SF,PHI,TE,2500,1.13,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jashaun Corbin,45515189,DAL,NYG,RB,4000,2.58,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Khalil Herbert,45515145,ATL,NO,RB,4200,2.53,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Carlos Washington Jr.,45515219,MIA,BUF,RB,4000,2.41,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jalen Tolbert,45515573,MIA,BUF,WR,3000,2.38,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,David Sills V,45515713,TB,LAR,WR,3000,2.37,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Devin Singletary,45515149,NYG,DAL,RB,4200,2.41,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ja'seem Reed,45515725,CAR,SEA,WR,3000,2.37,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Eli Stowers,45515783,PHI,SF,TE,2900,2.32,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,John Metchie III,45515447,CAR,SEA,WR,3200,2.34,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Zavion Thomas,45515481,CHI,DET,WR,3000,2.35,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,DJ Giddens,45515151,IND,CLE,RB,4100,2.28,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Roman Wilson,45515445,PIT,TEN,WR,3200,2.22,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ronnie Rivers,45515213,LAR,TB,RB,4000,2.28,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Carter Runyon,45515871,LV,ARI,TE,2500,2.30,0.0,,,2027-01-03T16:05:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Bam Knight,45515143,ARI,LV,RB,4300,2.30,0.0,,,2027-01-03T16:05:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Zach Ertz,45515795,PHI,SF,TE,2600,2.19,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Eli Heidenreich,45515269,PIT,TEN,RB,4000,2.23,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Michael Pittman Jr.,45515431,PIT,TEN,WR,3400,2.13,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Hayden Large,45515811,CHI,DET,TE,2500,2.18,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Trevor Etienne,45515299,CAR,SEA,RB,4000,2.14,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kevin Austin Jr.,45515607,NO,ATL,WR,3000,2.13,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kalel Mullings,45515199,TEN,PIT,RB,4000,2.05,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Luke Farrell,45515957,SF,PHI,TE,2500,2.02,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Andrew DePaola,45515905,MIN,NYJ,TE,2500,2.02,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Quez Watkins,45515537,IND,CLE,WR,3000,2.00,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Chris Blair,45515457,ATL,NO,WR,3000,2.06,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tory Horton,45515691,SEA,CAR,WR,3000,2.01,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Bauer Sharp,45515977,TB,LAR,TE,2500,1.96,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Montorie Foster Jr.,45515699,SEA,CAR,WR,3000,2.00,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Connor Heyward,45515207,LV,ARI,RB,4000,2.06,0.0,,,2027-01-03T16:05:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tai Felton,45515587,MIN,NYJ,WR,3000,1.95,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dylan Laube,45515205,LV,ARI,RB,4000,2.01,0.0,,,2027-01-03T16:05:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Qadir Ismail,45515809,CHI,DET,TE,2500,1.96,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Alex Bachman,45515571,LAR,TB,WR,3000,1.86,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Carsen Ryan,45515823,CLE,IND,TE,2500,1.82,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,CJ Daniels,45515561,LAR,TB,WR,3000,1.81,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jalin Hyatt,45515611,NYG,DAL,WR,3000,1.86,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Sterling Shepard,45515633,NYJ,MIN,WR,3000,1.77,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Zay Jones,45515659,ARI,LV,WR,3000,1.83,0.0,,,2027-01-03T16:05:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Raheim Sanders,45515115,CLE,IND,RB,4700,1.78,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jackson Meeks,45515845,DET,CHI,TE,2500,1.79,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brandon Johnson,45515671,PIT,TEN,WR,3000,1.71,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Malik Benson,45515551,LV,ARI,WR,3000,1.77,0.0,,,2027-01-03T16:05:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brandon Smith,45515675,PIT,TEN,WR,3000,1.68,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kylen Granson,45515851,TEN,PIT,TE,2500,1.66,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ja'Tavion Sanders,45515985,CAR,SEA,TE,2500,1.69,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Thomas Fidone II,45515925,NYG,DAL,TE,2500,1.70,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Malachi Corley,45515493,CLE,IND,WR,3000,1.62,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Isaiah Bond,45515499,CLE,IND,WR,3000,1.59,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Elijah Higgins,45515941,ARI,LV,TE,2500,1.66,0.0,,,2027-01-03T16:05:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brennan Presley,45515563,LAR,TB,WR,3000,1.57,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dalen Cambre,45515621,NYG,DAL,WR,3000,1.60,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cedrick Wilson Jr.,45515519,DET,CHI,WR,3000,1.60,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cedric Tillman,45515599,NO,ATL,WR,3000,1.59,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Antwane Wells Jr.,45515461,ATL,NO,WR,3000,1.58,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Nick Westbrook-Ikhine,45515547,IND,CLE,WR,3000,1.53,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Olamide Zaccheaus,45515459,ATL,NO,WR,3000,1.54,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jerome Ford,45515265,ARI,LV,RB,4000,1.56,0.0,,,2027-01-03T16:05:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Xavier Gipson,45515613,NYG,DAL,WR,3000,1.52,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Velus Jones Jr.,45515155,SEA,CAR,RB,4100,1.55,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brock Wright,45515837,DET,CHI,TE,2500,1.50,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jack Stoll,45515877,LAR,TB,TE,2500,1.46,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Cody White,45515585,MIN,NYJ,WR,3000,1.46,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jalen Reagor,45515575,MIA,BUF,WR,3000,1.41,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Hunter Luepke,45515185,DAL,NYG,RB,4000,1.47,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Charlie Woerner,45515797,ATL,NO,TE,2500,1.45,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Blake Whiteheart,45515821,CLE,IND,TE,2500,1.39,0.0,,,2027-01-03T13:00:00-05:00,Q,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Max Hurleman,45515663,PIT,TEN,WR,3000,1.37,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Treyton Welch,45515917,NO,ATL,TE,2500,1.42,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jamaal Pritchett,45515631,NYJ,MIN,WR,3000,1.36,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ben Yurosek,45515897,MIN,NYJ,TE,2500,1.35,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Barion Brown,45515597,NO,ATL,WR,3000,1.40,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jahdae Walker,45515483,CHI,DET,WR,3000,1.39,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Carson Steele,45515257,PHI,SF,RB,4000,1.34,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Patrick Ricard,45515241,NYG,DAL,RB,4000,1.37,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Eric Saubert,45515967,SEA,CAR,TE,2500,1.37,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tyler Conklin,45515839,DET,CHI,TE,2500,1.37,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jeremy Ruckert,45515929,NYJ,MIN,TE,2500,1.33,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Bryce Lance,45515601,NO,ATL,WR,3000,1.38,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ben Mann,45515927,NYG,DAL,TE,2500,1.36,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Johnny Mundt,45515933,PHI,SF,TE,2500,1.33,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Austin Hooper,45515799,ATL,NO,TE,2500,1.37,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Zamir White,45515231,NO,ATL,RB,4000,1.38,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tim Patrick,45515627,NYJ,MIN,WR,3000,1.28,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Zach Wood,45515915,NO,ATL,TE,2500,1.32,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Payne Durham,45515975,TB,LAR,TE,2500,1.26,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,DJ Herman,45515223,MIA,BUF,RB,4000,1.25,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Nick Kallerup,45515969,SEA,CAR,TE,2500,1.26,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jeshaun Jones,45515589,MIN,NYJ,WR,3000,1.24,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Isaiah Williams,45515443,NYJ,MIN,WR,3200,1.22,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dominic Lovett,45515517,DET,CHI,WR,3000,1.24,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brycen Tremayne,45515715,CAR,SEA,WR,3000,1.21,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Phillip Dorsett II,45515649,ARI,LV,WR,3000,1.22,0.0,,,2027-01-03T16:05:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dareke Young,45515549,LV,ARI,WR,3000,1.22,0.0,,,2027-01-03T16:05:00-05:00,,sheet:WR:below_cutoff
 nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Oscar Delp,45515909,NO,ATL,TE,2500,1.16,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jabari Small,45515193,DET,CHI,RB,4000,1.14,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Patrick Ricard,45515241,NYG,DAL,RB,4000,1.14,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jacob Cowing,45515679,SF,PHI,WR,3000,1.11,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brycen Tremayne,45515715,CAR,SEA,WR,3000,1.12,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ko Kieft,45515979,TB,LAR,TE,2500,1.10,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Isaiah Williams,45515443,NYJ,MIN,WR,3200,1.09,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Hunter Luepke,45515185,DAL,NYG,RB,4000,1.14,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kylen Granson,45515851,TEN,PIT,TE,2500,1.09,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Lew Nichols,45515267,PIT,TEN,RB,4000,1.10,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Evan Hull,45515259,ARI,LV,RB,4000,1.11,0.0,,,2027-01-03T16:05:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Isaiah Davis,45515245,NYJ,MIN,RB,4000,1.04,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,DeeJay Dallas,45515153,MIN,NYJ,RB,4100,1.07,0.0,,,2027-01-03T13:00:00-05:00,Q,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ben Mann,45515927,NYG,DAL,TE,2500,1.06,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jelani Woods,45515931,NYJ,MIN,TE,2500,1.03,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Anthony Tyus III,45515301,CAR,SEA,RB,4000,1.04,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Andrew Beck,45515247,NYJ,MIN,RB,4000,0.99,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dylan Laube,45515205,LV,ARI,RB,4000,1.03,0.0,,,2027-01-03T16:05:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Hunter Long,45515943,ARI,LV,TE,2500,0.95,0.0,,,2027-01-03T16:05:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Evan Hull,45515259,ARI,LV,RB,4000,1.15,0.0,,,2027-01-03T16:05:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Max Bredeson,45515227,MIN,NYJ,RB,4000,1.10,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jabari Small,45515193,DET,CHI,RB,4000,1.10,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Lew Nichols,45515267,PIT,TEN,RB,4000,1.09,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Isaiah Davis,45515245,NYJ,MIN,RB,4000,1.06,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jelani Woods,45515931,NYJ,MIN,TE,2500,1.06,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Will Kacmarek,45515885,MIA,BUF,TE,2500,1.05,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Anthony Tyus III,45515301,CAR,SEA,RB,4000,1.07,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ko Kieft,45515979,TB,LAR,TE,2500,1.05,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Greg Dortch,45515471,BUF,MIA,WR,3000,1.03,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,DeeJay Dallas,45515153,MIN,NYJ,RB,4100,1.04,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Erik Ezukanma,45515645,PHI,SF,WR,3000,1.01,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Andrew Beck,45515247,NYJ,MIN,RB,4000,1.01,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Robert Tonyan,45515953,PIT,TEN,TE,2500,0.99,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Theo Johnson,45515923,NYG,DAL,TE,2500,1.00,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Grant Calcaterra,45515935,PHI,SF,TE,2500,0.97,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,K.J. Osborn,45515523,TEN,PIT,WR,3000,0.93,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Hunter Long,45515943,ARI,LV,TE,2500,0.97,0.0,,,2027-01-03T16:05:00-05:00,,sheet:TE:below_cutoff
 nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Deion Burks,45515451,IND,CLE,WR,3100,0.89,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Devin Culp,45515899,MIN,NYJ,TE,2500,0.83,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Dareke Young,45515549,LV,ARI,WR,3000,0.87,0.0,,,2027-01-03T16:05:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Greg Dortch,45515471,BUF,MIA,WR,3000,0.83,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kaden Wetjen,45515665,PIT,TEN,WR,3000,0.83,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Britain Covey,45515639,PHI,SF,WR,3000,0.86,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Devin Culp,45515899,MIN,NYJ,TE,2500,0.81,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
 nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Pharaoh Brown,45515859,IND,CLE,TE,2500,0.79,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Carson Steele,45515257,PHI,SF,RB,4000,0.71,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Riley Nowakowski,45515275,PIT,TEN,RB,4000,0.71,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Zaire Mitchell-Paden,45515825,CLE,IND,TE,2500,0.68,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Johnny Mundt,45515933,PHI,SF,TE,2500,0.67,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,K.J. Osborn,45515523,TEN,PIT,WR,3000,0.67,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tay Martin,45515511,DET,CHI,WR,3000,0.68,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Nick Muse,45515801,ATL,NO,TE,2500,0.66,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,David Moore,45515717,CAR,SEA,WR,3000,0.64,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Chris Manhertz,45515921,NYG,DAL,TE,2500,0.63,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jacob Saylors,45515191,DET,CHI,RB,4000,0.62,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ke'Shawn Williams,45515647,ARI,LV,WR,3000,0.63,0.0,,,2027-01-03T16:05:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brady Russell,45515285,SEA,CAR,RB,4000,0.61,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Julius Chestnut,45515197,TEN,PIT,RB,4000,0.57,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jalen Cropper,45515603,NO,ATL,WR,3000,0.58,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Chris Manhertz,45515921,NYG,DAL,TE,2500,0.80,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Julius Chestnut,45515197,TEN,PIT,RB,4000,0.78,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Riley Nowakowski,45515275,PIT,TEN,RB,4000,0.80,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,David Moore,45515717,CAR,SEA,WR,3000,0.75,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kaden Wetjen,45515665,PIT,TEN,WR,3000,0.74,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Zaire Mitchell-Paden,45515825,CLE,IND,TE,2500,0.70,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brady Russell,45515285,SEA,CAR,RB,4000,0.71,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Rocco Underwood,45515937,PHI,SF,TE,2500,0.68,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brayden Willis,45515959,SF,PHI,TE,2500,0.68,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Tay Martin,45515511,DET,CHI,WR,3000,0.67,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Nick Muse,45515801,ATL,NO,TE,2500,0.62,0.0,,,2027-01-03T13:00:00-05:00,,sheet:TE:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Ke'Shawn Williams,45515647,ARI,LV,WR,3000,0.62,0.0,,,2027-01-03T16:05:00-05:00,,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jalen Cropper,45515603,NO,ATL,WR,3000,0.59,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
 nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Malik McClain,45515625,NYJ,MIN,WR,3000,0.56,0.0,,,2027-01-03T13:00:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kene Nwangwu,45515249,NYJ,MIN,RB,4000,0.53,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Irvin Charles,45515693,SEA,CAR,WR,3000,0.53,0.0,,,2027-01-03T13:00:00-05:00,Q,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Erik Ezukanma,45515645,PHI,SF,WR,3000,0.47,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Britain Covey,45515639,PHI,SF,WR,3000,0.47,0.0,,,2027-01-03T16:25:00-05:00,,sheet:WR:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Grant Calcaterra,45515935,PHI,SF,TE,2500,0.44,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Brayden Willis,45515959,SF,PHI,TE,2500,0.44,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Rocco Underwood,45515937,PHI,SF,TE,2500,0.31,0.0,,,2027-01-03T16:25:00-05:00,,sheet:TE:below_cutoff
-nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Christian McCaffrey,45515045,SF,PHI,RB,8000,0.00,0.0,,,2027-01-03T16:25:00-05:00,D,sheet:RB:override_D_projected_out
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Kene Nwangwu,45515249,NYJ,MIN,RB,4000,0.54,0.0,,,2027-01-03T13:00:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Irvin Charles,45515693,SEA,CAR,WR,3000,0.55,0.0,,,2027-01-03T13:00:00-05:00,Q,sheet:WR:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Jacob Saylors,45515191,DET,CHI,RB,4000,0.55,0.0,,,2027-01-03T16:25:00-05:00,,sheet:RB:below_cutoff
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,Christian McCaffrey,45515045,SF,PHI,RB,8000,0.00,0.0,,,2027-01-03T16:25:00-05:00,OUT,sheet:RB:override_projected_out
+nfl,DK,nfl-2027-01-03-dk-main,NFL Week 17 Main,CeeDee Lamb,45515307,DAL,NYG,WR,8300,0.00,0.0,,,2027-01-03T13:00:00-05:00,D,sheet:WR:doubtful_projected_out
